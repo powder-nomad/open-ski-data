@@ -318,13 +318,263 @@
       "connected_lift_ids": []
     },
     {
-      "id": "unnamed-791217774",
-      "name": "unnamed-791217774",
-      "name_i18n": {},
+      "id": "apple",
+      "name": "Apple",
+      "name_i18n": {
+        "ko": "애플",
+        "en": "Apple",
+        "ja": "ジャアハウル"
+      },
+      "capacity_per_hour": 2400,
+      "length_m": 615,
+      "seats": 4,
+      "ride_time_s": 220
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "name_i18n": {
+        "ko": "체리",
+        "en": "Cherry",
+        "ja": "カエライ"
+      },
+      "capacity_per_hour": 3085,
+      "length_m": 1030,
+      "seats": 6,
+      "ride_time_s": 360,
+      "coordinates": [
+        {
+          "lat": 37.177298,
+          "lon": 128.94641,
+          "alt_m": null
+        },
+        {
+          "lat": 37.177156,
+          "lon": 128.946241,
+          "alt_m": null
+        },
+        {
+          "lat": 37.177015,
+          "lon": 128.946073,
+          "alt_m": null
+        },
+        {
+          "lat": 37.176894,
+          "lon": 128.94589,
+          "alt_m": null
+        },
+        {
+          "lat": 37.176772,
+          "lon": 128.945708,
+          "alt_m": null
+        },
+        {
+          "lat": 37.176651,
+          "lon": 128.945525,
+          "alt_m": null
+        },
+        {
+          "lat": 37.176474,
+          "lon": 128.945307,
+          "alt_m": null
+        },
+        {
+          "lat": 37.176296,
+          "lon": 128.945089,
+          "alt_m": null
+        },
+        {
+          "lat": 37.176119,
+          "lon": 128.944871,
+          "alt_m": null
+        },
+        {
+          "lat": 37.175941,
+          "lon": 128.944653,
+          "alt_m": null
+        },
+        {
+          "lat": 37.175764,
+          "lon": 128.944435,
+          "alt_m": null
+        },
+        {
+          "lat": 37.175586,
+          "lon": 128.944217,
+          "alt_m": null
+        },
+        {
+          "lat": 37.175408,
+          "lon": 128.943999,
+          "alt_m": null
+        },
+        {
+          "lat": 37.175231,
+          "lon": 128.943781,
+          "alt_m": null
+        },
+        {
+          "lat": 37.175053,
+          "lon": 128.943563,
+          "alt_m": null
+        },
+        {
+          "lat": 37.174876,
+          "lon": 128.943345,
+          "alt_m": null
+        },
+        {
+          "lat": 37.174698,
+          "lon": 128.943128,
+          "alt_m": null
+        },
+        {
+          "lat": 37.174514,
+          "lon": 128.942891,
+          "alt_m": null
+        },
+        {
+          "lat": 37.174329,
+          "lon": 128.942654,
+          "alt_m": null
+        },
+        {
+          "lat": 37.174145,
+          "lon": 128.942417,
+          "alt_m": null
+        },
+        {
+          "lat": 37.17396,
+          "lon": 128.94218,
+          "alt_m": null
+        },
+        {
+          "lat": 37.173776,
+          "lon": 128.941943,
+          "alt_m": null
+        },
+        {
+          "lat": 37.173591,
+          "lon": 128.941706,
+          "alt_m": null
+        },
+        {
+          "lat": 37.173422,
+          "lon": 128.941499,
+          "alt_m": null
+        },
+        {
+          "lat": 37.173252,
+          "lon": 128.941292,
+          "alt_m": null
+        },
+        {
+          "lat": 37.173083,
+          "lon": 128.941085,
+          "alt_m": null
+        },
+        {
+          "lat": 37.172914,
+          "lon": 128.940878,
+          "alt_m": null
+        },
+        {
+          "lat": 37.172745,
+          "lon": 128.940671,
+          "alt_m": null
+        },
+        {
+          "lat": 37.172581,
+          "lon": 128.94046,
+          "alt_m": null
+        },
+        {
+          "lat": 37.172418,
+          "lon": 128.94025,
+          "alt_m": null
+        },
+        {
+          "lat": 37.172255,
+          "lon": 128.94004,
+          "alt_m": null
+        },
+        {
+          "lat": 37.172092,
+          "lon": 128.939829,
+          "alt_m": null
+        },
+        {
+          "lat": 37.171928,
+          "lon": 128.939619,
+          "alt_m": null
+        },
+        {
+          "lat": 37.171824,
+          "lon": 128.939466,
+          "alt_m": null
+        },
+        {
+          "lat": 37.171719,
+          "lon": 128.939313,
+          "alt_m": null
+        },
+        {
+          "lat": 37.171584,
+          "lon": 128.939158,
+          "alt_m": null
+        },
+        {
+          "lat": 37.17145,
+          "lon": 128.939003,
+          "alt_m": null
+        }
+      ],
       "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 2029,
-      "vertical_m": null,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "source_url": "https://www.o2resort.com/SKI/slope.jsp",
+        "last_verified": "2026-12-01"
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "name_i18n": {
+        "ko": "오렌지",
+        "en": "Orange",
+        "ja": "オレンジ"
+      },
+      "capacity_per_hour": 3600,
+      "length_m": 526,
+      "seats": 8,
+      "ride_time_s": 180
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "name_i18n": {
+        "ko": "토마토",
+        "en": "Tomato",
+        "ja": "パオマアパオ"
+      },
+      "capacity_per_hour": 3085,
+      "length_m": 865,
+      "seats": 6,
+      "ride_time_s": 300
+    },
+    {
+      "id": "sweet-shuttle",
+      "name": "Sweet Shuttle",
+      "name_i18n": {
+        "ko": "스위트셔틀",
+        "en": "Sweet Shuttle",
+        "ja": "サウジャウィパウサヨパウル"
+      },
+      "capacity_per_hour": 2400,
+      "length_m": 2161,
+      "seats": 8,
+      "ride_time_s": 630,
       "coordinates": [
         {
           "lat": 37.177881,
@@ -717,271 +967,13 @@
           "alt_m": null
         }
       ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-791217775",
-      "name": "unnamed-791217775",
-      "name_i18n": {},
       "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 924.3,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 37.177298,
-          "lon": 128.94641,
-          "alt_m": null
-        },
-        {
-          "lat": 37.177156,
-          "lon": 128.946241,
-          "alt_m": null
-        },
-        {
-          "lat": 37.177015,
-          "lon": 128.946073,
-          "alt_m": null
-        },
-        {
-          "lat": 37.176894,
-          "lon": 128.94589,
-          "alt_m": null
-        },
-        {
-          "lat": 37.176772,
-          "lon": 128.945708,
-          "alt_m": null
-        },
-        {
-          "lat": 37.176651,
-          "lon": 128.945525,
-          "alt_m": null
-        },
-        {
-          "lat": 37.176474,
-          "lon": 128.945307,
-          "alt_m": null
-        },
-        {
-          "lat": 37.176296,
-          "lon": 128.945089,
-          "alt_m": null
-        },
-        {
-          "lat": 37.176119,
-          "lon": 128.944871,
-          "alt_m": null
-        },
-        {
-          "lat": 37.175941,
-          "lon": 128.944653,
-          "alt_m": null
-        },
-        {
-          "lat": 37.175764,
-          "lon": 128.944435,
-          "alt_m": null
-        },
-        {
-          "lat": 37.175586,
-          "lon": 128.944217,
-          "alt_m": null
-        },
-        {
-          "lat": 37.175408,
-          "lon": 128.943999,
-          "alt_m": null
-        },
-        {
-          "lat": 37.175231,
-          "lon": 128.943781,
-          "alt_m": null
-        },
-        {
-          "lat": 37.175053,
-          "lon": 128.943563,
-          "alt_m": null
-        },
-        {
-          "lat": 37.174876,
-          "lon": 128.943345,
-          "alt_m": null
-        },
-        {
-          "lat": 37.174698,
-          "lon": 128.943128,
-          "alt_m": null
-        },
-        {
-          "lat": 37.174514,
-          "lon": 128.942891,
-          "alt_m": null
-        },
-        {
-          "lat": 37.174329,
-          "lon": 128.942654,
-          "alt_m": null
-        },
-        {
-          "lat": 37.174145,
-          "lon": 128.942417,
-          "alt_m": null
-        },
-        {
-          "lat": 37.17396,
-          "lon": 128.94218,
-          "alt_m": null
-        },
-        {
-          "lat": 37.173776,
-          "lon": 128.941943,
-          "alt_m": null
-        },
-        {
-          "lat": 37.173591,
-          "lon": 128.941706,
-          "alt_m": null
-        },
-        {
-          "lat": 37.173422,
-          "lon": 128.941499,
-          "alt_m": null
-        },
-        {
-          "lat": 37.173252,
-          "lon": 128.941292,
-          "alt_m": null
-        },
-        {
-          "lat": 37.173083,
-          "lon": 128.941085,
-          "alt_m": null
-        },
-        {
-          "lat": 37.172914,
-          "lon": 128.940878,
-          "alt_m": null
-        },
-        {
-          "lat": 37.172745,
-          "lon": 128.940671,
-          "alt_m": null
-        },
-        {
-          "lat": 37.172581,
-          "lon": 128.94046,
-          "alt_m": null
-        },
-        {
-          "lat": 37.172418,
-          "lon": 128.94025,
-          "alt_m": null
-        },
-        {
-          "lat": 37.172255,
-          "lon": 128.94004,
-          "alt_m": null
-        },
-        {
-          "lat": 37.172092,
-          "lon": 128.939829,
-          "alt_m": null
-        },
-        {
-          "lat": 37.171928,
-          "lon": 128.939619,
-          "alt_m": null
-        },
-        {
-          "lat": 37.171824,
-          "lon": 128.939466,
-          "alt_m": null
-        },
-        {
-          "lat": 37.171719,
-          "lon": 128.939313,
-          "alt_m": null
-        },
-        {
-          "lat": 37.171584,
-          "lon": 128.939158,
-          "alt_m": null
-        },
-        {
-          "lat": 37.17145,
-          "lon": 128.939003,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "apple",
-      "name": "Apple",
-      "name_i18n": {
-        "ko": "애플",
-        "en": "Apple",
-        "ja": "ジャアハウル"
-      },
-      "capacity_per_hour": 2400,
-      "length_m": 615,
-      "seats": 4,
-      "ride_time_s": 220
-    },
-    {
-      "id": "cherry",
-      "name": "Cherry",
-      "name_i18n": {
-        "ko": "체리",
-        "en": "Cherry",
-        "ja": "カエライ"
-      },
-      "capacity_per_hour": 3085,
-      "length_m": 1030,
-      "seats": 6,
-      "ride_time_s": 360
-    },
-    {
-      "id": "orange",
-      "name": "Orange",
-      "name_i18n": {
-        "ko": "오렌지",
-        "en": "Orange",
-        "ja": "オレンジ"
-      },
-      "capacity_per_hour": 3600,
-      "length_m": 526,
-      "seats": 8,
-      "ride_time_s": 180
-    },
-    {
-      "id": "tomato",
-      "name": "Tomato",
-      "name_i18n": {
-        "ko": "토마토",
-        "en": "Tomato",
-        "ja": "パオマアパオ"
-      },
-      "capacity_per_hour": 3085,
-      "length_m": 865,
-      "seats": 6,
-      "ride_time_s": 300
-    },
-    {
-      "id": "sweet-shuttle",
-      "name": "Sweet Shuttle",
-      "name_i18n": {
-        "ko": "스위트셔틀",
-        "en": "Sweet Shuttle",
-        "ja": "サウジャウィパウサヨパウル"
-      },
-      "capacity_per_hour": 2400,
-      "length_m": 2161,
-      "seats": 8,
-      "ride_time_s": 630
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "source_url": "https://www.o2resort.com/SKI/slope.jsp",
+        "last_verified": "2026-12-01"
+      }
     }
   ]
 }
