@@ -2950,6 +2950,126 @@
       "from": "osm-533259303",
       "to": "rainbow-1",
       "at": "2026-10-19"
+    },
+    {
+      "seq": 368,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286800",
+      "to": "head",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 369,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-823362870",
+      "to": "happy",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 370,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286700",
+      "to": "glory3",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 371,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286711",
+      "to": "dream1",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 372,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286712",
+      "to": "dream1",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 373,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286714",
+      "to": "dream1",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 374,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286607",
+      "to": "dream1",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 375,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286600",
+      "to": "passion1",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 376,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286601",
+      "to": "passion1",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 377,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286604",
+      "to": "passion1",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 378,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-82336286809",
+      "to": "challenge2",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 379,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-823362869",
+      "to": "challenge3",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 380,
+      "kind": "lift",
+      "place_slug": "o2",
+      "from": "unnamed-791217774",
+      "to": "sweet-shuttle",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 381,
+      "kind": "lift",
+      "place_slug": "o2",
+      "from": "unnamed-791217775",
+      "to": "cherry",
+      "at": "2026-12-01"
+    },
+    {
+      "seq": 382,
+      "kind": "slope",
+      "place_slug": "o2",
+      "from": "unnamed-823362871",
+      "to": "glory2",
+      "at": "2026-12-01"
     }
   ]
 }
