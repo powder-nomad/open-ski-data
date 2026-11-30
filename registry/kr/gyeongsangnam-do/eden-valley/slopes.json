@@ -32,7 +32,26 @@
       "length_m": 454,
       "width_m": 45,
       "area_m2": 43162,
-      "avg_angle_deg": 5.710593137499643
+      "avg_angle_deg": 5.710593137499643,
+      "coordinates": [
+        {
+          "lat": 35.425087,
+          "lon": 128.9851393
+        },
+        {
+          "lat": 35.4267816,
+          "lon": 128.9848582
+        },
+        {
+          "lat": 35.427912,
+          "lon": 128.9846445
+        }
+      ],
+      "provenance": {
+        "source": "osm",
+        "osm_way_id": 295407266,
+        "last_verified": "2026-12-01"
+      }
     },
     {
       "id": "jupiter",
