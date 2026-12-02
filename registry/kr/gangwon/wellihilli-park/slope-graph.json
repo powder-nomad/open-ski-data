@@ -147,7 +147,7 @@
   "edges": [
     {
       "id": "e-1036240367-9546976557",
-      "lift_id": "unnamed",
+      "lift_id": "family",
       "kind": "lift",
       "from": "n-9546976557",
       "to": "n-9546976558",
@@ -257,7 +257,8 @@
         "source": "osm",
         "osm_way_id": 1036240368,
         "observed_count": 1
-      }
+      },
+      "lift_id": "delta"
     },
     {
       "id": "e-1036240369-9546976561",
@@ -306,7 +307,8 @@
         "source": "osm",
         "osm_way_id": 1036240369,
         "observed_count": 4
-      }
+      },
+      "lift_id": "bravo"
     },
     {
       "id": "e-1036250234-9546979309",
@@ -355,7 +357,8 @@
         "source": "osm",
         "osm_way_id": 1036250234,
         "observed_count": 8
-      }
+      },
+      "lift_id": "challenge"
     },
     {
       "id": "e-1036250235-9546979311",
@@ -379,7 +382,8 @@
         "source": "osm",
         "osm_way_id": 1036250235,
         "observed_count": 0
-      }
+      },
+      "lift_id": "echo"
     },
     {
       "id": "e-1036250236-9546979313",
@@ -483,7 +487,8 @@
         "source": "osm",
         "osm_way_id": 1036250237,
         "observed_count": 2
-      }
+      },
+      "lift_id": "new-alpha"
     },
     {
       "id": "e-1036250238-9547055717",
@@ -532,7 +537,8 @@
         "source": "osm",
         "osm_way_id": 1036250238,
         "observed_count": 1
-      }
+      },
+      "lift_id": "alpha"
     },
     {
       "id": "e-1036272167-9547237734",
@@ -561,7 +567,7 @@
     },
     {
       "id": "e-1037974232-9560416649",
-      "slope_id": null,
+      "slope_id": "d2",
       "kind": "slope",
       "from": "n-9560416649",
       "to": "n-9560416653",

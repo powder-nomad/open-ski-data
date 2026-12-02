@@ -170,7 +170,35 @@
       "difficulty": "terrain_park",
       "length_m": 150,
       "min_angle_deg": 4.9,
-      "max_angle_deg": 25.8
+      "max_angle_deg": 25.8,
+      "coordinates": [
+        {
+          "lat": 37.4868091,
+          "lon": 128.2475723
+        },
+        {
+          "lat": 37.4872561,
+          "lon": 128.2482429
+        },
+        {
+          "lat": 37.4891532,
+          "lon": 128.2491726
+        },
+        {
+          "lat": 37.4893014,
+          "lon": 128.2489881
+        },
+        {
+          "lat": 37.4895089,
+          "lon": 128.2489905
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "osm_way_id": 1037974232,
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      }
     },
     {
       "id": "d",
