@@ -3276,6 +3276,14 @@
       "from": "unnamed",
       "to": "family",
       "at": "2026-12-03"
+    },
+    {
+      "seq": 408,
+      "kind": "slope",
+      "place_slug": "konjiam",
+      "from": "whisen",
+      "to": "gram",
+      "at": "2026-12-03"
     }
   ]
 }

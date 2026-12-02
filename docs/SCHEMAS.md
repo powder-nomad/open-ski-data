@@ -82,6 +82,9 @@ Catalog of every run / trail on the mountain.
     * id        : string | integer — stable identifier
     * name      : string
       name_i18n : object<lang, string>
+      closed    : boolean — out of service; kept for history and name, not routed (absent = open)
+      former_names : array of {name: object<lang, string>, searchable?: boolean (default true), until?: string} —
+                  names before a resort renamed it; searchable: false when another current slope uses that name now
       type      : enum[run, lift, access_route]
       difficulty: enum (unified international band — see below)
       length_m  : number | null
@@ -133,6 +136,9 @@ Catalog of every lift, gondola, magic carpet.
     * id        : string | integer
     * name      : string
       name_i18n : object<lang, string>
+      closed    : boolean — out of service; kept for history and name, not routed (absent = open)
+      former_names : array of {name: object<lang, string>, searchable?: boolean (default true), until?: string} —
+                  names before a resort renamed it; searchable: false when another current lift uses that name now
       type      : string — open-ended (chair, gondola, magic_carpet, t-bar, …)
       capacity_per_hour : integer | null
       length_m  : number | null

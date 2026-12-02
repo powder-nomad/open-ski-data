@@ -72,8 +72,11 @@
     },
     {
       "id": "unnamed-975335048",
-      "name": "unnamed-975335048",
-      "name_i18n": {},
+      "name": "Challenge",
+      "name_i18n": {
+        "ko": "챌린지",
+        "en": "Challenge"
+      },
       "type": "run",
       "length_m": 525.8,
       "coordinates": [
@@ -125,12 +128,21 @@
       "connected_slope_ids": [
         "unnamed"
       ],
-      "connected_lift_ids": []
+      "connected_lift_ids": [],
+      "closed": true,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "unnamed-975335061",
-      "name": "unnamed-975335061",
-      "name_i18n": {},
+      "name": "Shortcut",
+      "name_i18n": {
+        "ko": "쇼트컷",
+        "en": "Shortcut"
+      },
       "type": "run",
       "length_m": 229.6,
       "coordinates": [
@@ -171,7 +183,13 @@
         "unnamed",
         "unnamed-975335063"
       ],
-      "connected_lift_ids": []
+      "connected_lift_ids": [],
+      "closed": true,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "unnamed-975335062",
@@ -287,69 +305,6 @@
       "connected_lift_ids": []
     },
     {
-      "id": "unnamed-975335079",
-      "name": "unnamed-975335079",
-      "name_i18n": {},
-      "type": "run",
-      "length_m": 78,
-      "coordinates": [
-        {
-          "lat": 35.881972,
-          "lon": 127.731691
-        },
-        {
-          "lat": 35.882089,
-          "lon": 127.731501
-        },
-        {
-          "lat": 35.882206,
-          "lon": 127.731311
-        },
-        {
-          "lat": 35.882281,
-          "lon": 127.73114
-        },
-        {
-          "lat": 35.882356,
-          "lon": 127.730969
-        }
-      ],
-      "connected_slope_ids": [
-        "unnamed",
-        "unnamed-975335043",
-        "unnamed-975335078",
-        "unnamed-975335080"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-975335080",
-      "name": "unnamed-975335080",
-      "name_i18n": {},
-      "type": "run",
-      "length_m": 56.7,
-      "coordinates": [
-        {
-          "lat": 35.882356,
-          "lon": 127.730969
-        },
-        {
-          "lat": 35.882428,
-          "lon": 127.73068
-        },
-        {
-          "lat": 35.882436,
-          "lon": 127.730353
-        }
-      ],
-      "connected_slope_ids": [
-        "unnamed",
-        "unnamed-975335043",
-        "unnamed-975335079"
-      ],
-      "connected_lift_ids": []
-    },
-    {
       "id": "unnamed-975335081",
       "name": "unnamed-975335081",
       "name_i18n": {},
@@ -410,8 +365,11 @@
     },
     {
       "id": "unnamed-97533508300",
-      "name": "unnamed-97533508300",
-      "name_i18n": {},
+      "name": "Silk Road (former stretch)",
+      "name_i18n": {
+        "ko": "실크로드 (옛 구간)",
+        "en": "Silk Road (former stretch)"
+      },
       "type": "run",
       "length_m": 253.1,
       "coordinates": [
@@ -440,7 +398,13 @@
         "unnamed",
         "unnamed-97533508303"
       ],
-      "connected_lift_ids": []
+      "connected_lift_ids": [],
+      "closed": true,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "soyokgihang",
@@ -2223,6 +2187,66 @@
           "lon": 127.7493839
         }
       ]
+    },
+    {
+      "id": "h-spitz",
+      "name": "H. Spitz",
+      "name_i18n": {
+        "ko": "H.스피츠",
+        "en": "H. Spitz"
+      },
+      "type": "run",
+      "difficulty": null,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "moderato",
+      "name": "Moderato",
+      "name_i18n": {
+        "ko": "모데라토",
+        "en": "Moderato"
+      },
+      "type": "run",
+      "difficulty": null,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "r-gardner",
+      "name": "R. Gardner",
+      "name_i18n": {
+        "ko": "R.가드너",
+        "en": "R. Gardner"
+      },
+      "type": "run",
+      "difficulty": null,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo",
+      "name_i18n": {
+        "ko": "플라밍고",
+        "en": "Flamingo"
+      },
+      "type": "run",
+      "difficulty": null,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     }
   ]
 }
