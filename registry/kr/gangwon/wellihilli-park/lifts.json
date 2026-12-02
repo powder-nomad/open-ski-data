@@ -5,15 +5,284 @@
   "place_slug": "wellihilli-park",
   "lifts": [
     {
-      "id": "unnamed",
-      "name": "패밀리 리프트 (초중급)",
+      "id": "unnamed-1036272167",
+      "name": "unnamed-1036272167",
       "name_i18n": {
-        "en": "패밀리 리프트 (초중급)"
+        "ko": "눈썰매장 무빙워크"
       },
-      "type": "chair_lift",
+      "type": "magic_carpet",
       "capacity_per_hour": null,
-      "length_m": 737,
+      "length_m": 102.2,
       "vertical_m": null,
+      "coordinates": [
+        {
+          "lat": 37.490276,
+          "lon": 128.25049,
+          "alt_m": null
+        },
+        {
+          "lat": 37.490096,
+          "lon": 128.25067,
+          "alt_m": null
+        },
+        {
+          "lat": 37.489917,
+          "lon": 128.25085,
+          "alt_m": null
+        },
+        {
+          "lat": 37.489737,
+          "lon": 128.251031,
+          "alt_m": null
+        },
+        {
+          "lat": 37.489557,
+          "lon": 128.251211,
+          "alt_m": null
+        }
+      ],
+      "connected_slope_ids": [],
+      "connected_lift_ids": []
+    },
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "name_i18n": {
+        "ko": "알파",
+        "en": "Alpha",
+        "ja": "アルファ"
+      },
+      "length_m": 484,
+      "seats": 4,
+      "ride_time_s": 130,
+      "coordinates": [
+        {
+          "lat": 37.4901261,
+          "lon": 128.2502122
+        },
+        {
+          "lat": 37.4897139,
+          "lon": 128.2507002
+        },
+        {
+          "lat": 37.4893471,
+          "lon": 128.2511345
+        },
+        {
+          "lat": 37.488963,
+          "lon": 128.2515893
+        },
+        {
+          "lat": 37.4884052,
+          "lon": 128.2522497
+        },
+        {
+          "lat": 37.4876801,
+          "lon": 128.2531082
+        },
+        {
+          "lat": 37.4869737,
+          "lon": 128.2539446
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "osm_way_id": 1036250238,
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      }
+    },
+    {
+      "id": "new-alpha",
+      "name": "New Alpha",
+      "name_i18n": {
+        "ko": "뉴알파",
+        "en": "New Alpha",
+        "ja": "ニューアルファ"
+      },
+      "length_m": 464,
+      "seats": 4,
+      "ride_time_s": 125,
+      "coordinates": [
+        {
+          "lat": 37.489932,
+          "lon": 128.2502718
+        },
+        {
+          "lat": 37.4896382,
+          "lon": 128.250617
+        },
+        {
+          "lat": 37.4892643,
+          "lon": 128.2510563
+        },
+        {
+          "lat": 37.4889133,
+          "lon": 128.2514687
+        },
+        {
+          "lat": 37.4883278,
+          "lon": 128.2521567
+        },
+        {
+          "lat": 37.4876173,
+          "lon": 128.2529915
+        },
+        {
+          "lat": 37.4868817,
+          "lon": 128.2538558
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "osm_way_id": 1036250237,
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      }
+    },
+    {
+      "id": "bravo",
+      "name": "Bravo",
+      "name_i18n": {
+        "ko": "브라보",
+        "en": "Bravo",
+        "ja": "ブラボー"
+      },
+      "length_m": 776,
+      "seats": 4,
+      "ride_time_s": 209,
+      "coordinates": [
+        {
+          "lat": 37.4887397,
+          "lon": 128.2502778
+        },
+        {
+          "lat": 37.4868727,
+          "lon": 128.2499999
+        },
+        {
+          "lat": 37.4861797,
+          "lon": 128.2498968
+        },
+        {
+          "lat": 37.4839731,
+          "lon": 128.2495684
+        },
+        {
+          "lat": 37.4823902,
+          "lon": 128.2493328
+        },
+        {
+          "lat": 37.4814613,
+          "lon": 128.2491945
+        },
+        {
+          "lat": 37.4811111,
+          "lon": 128.2491424
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "osm_way_id": 1036240369,
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      }
+    },
+    {
+      "id": "delta",
+      "name": "Delta",
+      "name_i18n": {
+        "ko": "델타",
+        "en": "Delta",
+        "ja": "デルタ"
+      },
+      "length_m": 580,
+      "seats": 4,
+      "ride_time_s": 154,
+      "coordinates": [
+        {
+          "lat": 37.4900392,
+          "lon": 128.2491759
+        },
+        {
+          "lat": 37.4889984,
+          "lon": 128.2486923
+        },
+        {
+          "lat": 37.4887271,
+          "lon": 128.2485663
+        },
+        {
+          "lat": 37.4883664,
+          "lon": 128.2483987
+        },
+        {
+          "lat": 37.4879387,
+          "lon": 128.2482
+        },
+        {
+          "lat": 37.4871971,
+          "lon": 128.2478555
+        },
+        {
+          "lat": 37.4864938,
+          "lon": 128.2475287
+        },
+        {
+          "lat": 37.4855831,
+          "lon": 128.2471056
+        },
+        {
+          "lat": 37.4851846,
+          "lon": 128.2469205
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "osm_way_id": 1036240368,
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      }
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "name_i18n": {
+        "ko": "에코",
+        "en": "Echo",
+        "ja": "エコー"
+      },
+      "length_m": 642,
+      "seats": 4,
+      "ride_time_s": 170,
+      "coordinates": [
+        {
+          "lat": 37.4854364,
+          "lon": 128.2411351
+        },
+        {
+          "lat": 37.4803209,
+          "lon": 128.2434258
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "osm_way_id": 1036250235,
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "name_i18n": {
+        "ko": "패밀리",
+        "en": "Family",
+        "ja": "ファミリー"
+      },
+      "length_m": 743,
+      "seats": 4,
+      "ride_time_s": 195,
       "coordinates": [
         {
           "lat": 37.490862,
@@ -161,122 +430,12 @@
           "alt_m": null
         }
       ],
-      "connected_slope_ids": [
-        "e",
-        "e1",
-        "s2"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-1036272167",
-      "name": "unnamed-1036272167",
-      "name_i18n": {},
-      "type": "magic_carpet",
-      "capacity_per_hour": null,
-      "length_m": 102.2,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 37.490276,
-          "lon": 128.25049,
-          "alt_m": null
-        },
-        {
-          "lat": 37.490096,
-          "lon": 128.25067,
-          "alt_m": null
-        },
-        {
-          "lat": 37.489917,
-          "lon": 128.25085,
-          "alt_m": null
-        },
-        {
-          "lat": 37.489737,
-          "lon": 128.251031,
-          "alt_m": null
-        },
-        {
-          "lat": 37.489557,
-          "lon": 128.251211,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "alpha",
-      "name": "Alpha",
-      "name_i18n": {
-        "ko": "알파",
-        "en": "Alpha",
-        "ja": "アルファ"
-      },
-      "length_m": 484,
-      "seats": 4,
-      "ride_time_s": 130
-    },
-    {
-      "id": "new-alpha",
-      "name": "New Alpha",
-      "name_i18n": {
-        "ko": "뉴알파",
-        "en": "New Alpha",
-        "ja": "ニューアルファ"
-      },
-      "length_m": 464,
-      "seats": 4,
-      "ride_time_s": 125
-    },
-    {
-      "id": "bravo",
-      "name": "Bravo",
-      "name_i18n": {
-        "ko": "브라보",
-        "en": "Bravo",
-        "ja": "ブラボー"
-      },
-      "length_m": 776,
-      "seats": 4,
-      "ride_time_s": 209
-    },
-    {
-      "id": "delta",
-      "name": "Delta",
-      "name_i18n": {
-        "ko": "델타",
-        "en": "Delta",
-        "ja": "デルタ"
-      },
-      "length_m": 580,
-      "seats": 4,
-      "ride_time_s": 154
-    },
-    {
-      "id": "echo",
-      "name": "Echo",
-      "name_i18n": {
-        "ko": "에코",
-        "en": "Echo",
-        "ja": "エコー"
-      },
-      "length_m": 642,
-      "seats": 4,
-      "ride_time_s": 170
-    },
-    {
-      "id": "family",
-      "name": "Family",
-      "name_i18n": {
-        "ko": "패밀리",
-        "en": "Family",
-        "ja": "ファミリー"
-      },
-      "length_m": 743,
-      "seats": 4,
-      "ride_time_s": 195
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "challenge",
@@ -288,7 +447,43 @@
       },
       "length_m": 765,
       "seats": 4,
-      "ride_time_s": 200
+      "ride_time_s": 200,
+      "coordinates": [
+        {
+          "lat": 37.4856485,
+          "lon": 128.2488194
+        },
+        {
+          "lat": 37.4850888,
+          "lon": 128.2483512
+        },
+        {
+          "lat": 37.4835665,
+          "lon": 128.2470777
+        },
+        {
+          "lat": 37.4827093,
+          "lon": 128.2463607
+        },
+        {
+          "lat": 37.4819348,
+          "lon": 128.2457128
+        },
+        {
+          "lat": 37.4805405,
+          "lon": 128.2445465
+        },
+        {
+          "lat": 37.4802651,
+          "lon": 128.2443161
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "osm_way_id": 1036250234,
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      }
     },
     {
       "id": "gondola",

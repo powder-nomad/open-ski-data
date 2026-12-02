@@ -3268,6 +3268,14 @@
       "from": "unnamed-945151680",
       "to": "homebot",
       "at": "2026-12-03"
+    },
+    {
+      "seq": 407,
+      "kind": "lift",
+      "place_slug": "wellihilli-park",
+      "from": "unnamed",
+      "to": "family",
+      "at": "2026-12-03"
     }
   ]
 }
