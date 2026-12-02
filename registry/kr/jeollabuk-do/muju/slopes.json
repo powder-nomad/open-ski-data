@@ -5,44 +5,6 @@
   "place_slug": "muju",
   "slopes": [
     {
-      "id": "unnamed-975335041",
-      "name": "unnamed-975335041",
-      "name_i18n": {},
-      "type": "run",
-      "difficulty": "intermediate",
-      "length_m": 142.3,
-      "coordinates": [
-        {
-          "lat": 35.885625,
-          "lon": 127.728988
-        },
-        {
-          "lat": 35.885797,
-          "lon": 127.728754
-        },
-        {
-          "lat": 35.885968,
-          "lon": 127.72852
-        },
-        {
-          "lat": 35.88614,
-          "lon": 127.728286
-        },
-        {
-          "lat": 35.886312,
-          "lon": 127.728051
-        },
-        {
-          "lat": 35.886484,
-          "lon": 127.727817
-        }
-      ],
-      "connected_slope_ids": [
-        "unnamed"
-      ],
-      "connected_lift_ids": []
-    },
-    {
       "id": "unnamed-975335043",
       "name": "unnamed-975335043",
       "name_i18n": {},
@@ -166,60 +128,6 @@
       "connected_lift_ids": []
     },
     {
-      "id": "unnamed-975335057",
-      "name": "unnamed-975335057",
-      "name_i18n": {},
-      "type": "run",
-      "length_m": 178.1,
-      "coordinates": [
-        {
-          "lat": 35.885512,
-          "lon": 127.745305
-        },
-        {
-          "lat": 35.88564,
-          "lon": 127.745417
-        },
-        {
-          "lat": 35.885833,
-          "lon": 127.745593
-        },
-        {
-          "lat": 35.886025,
-          "lon": 127.745769
-        },
-        {
-          "lat": 35.886122,
-          "lon": 127.745936
-        },
-        {
-          "lat": 35.886218,
-          "lon": 127.746103
-        },
-        {
-          "lat": 35.886296,
-          "lon": 127.746261
-        },
-        {
-          "lat": 35.886375,
-          "lon": 127.74642
-        },
-        {
-          "lat": 35.886489,
-          "lon": 127.746569
-        },
-        {
-          "lat": 35.886603,
-          "lon": 127.746718
-        }
-      ],
-      "connected_slope_ids": [
-        "spie-lowest",
-        "unnamed"
-      ],
-      "connected_lift_ids": []
-    },
-    {
       "id": "unnamed-975335061",
       "name": "unnamed-975335061",
       "name_i18n": {},
@@ -267,8 +175,12 @@
     },
     {
       "id": "unnamed-975335062",
-      "name": "unnamed-975335062",
-      "name_i18n": {},
+      "name": "Western",
+      "name_i18n": {
+        "ko": "웨스턴",
+        "en": "Western",
+        "ja": "ウェスタン"
+      },
       "type": "run",
       "length_m": 181.7,
       "coordinates": [
@@ -312,7 +224,13 @@
       "connected_slope_ids": [
         "unnamed"
       ],
-      "connected_lift_ids": []
+      "connected_lift_ids": [],
+      "difficulty": "intermediate",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "unnamed-975335063",
@@ -365,36 +283,6 @@
       "connected_slope_ids": [
         "unnamed",
         "unnamed-975335061"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-975335078",
-      "name": "unnamed-975335078",
-      "name_i18n": {},
-      "type": "run",
-      "length_m": 89.2,
-      "coordinates": [
-        {
-          "lat": 35.8819717,
-          "lon": 127.7316909
-        },
-        {
-          "lat": 35.8823275,
-          "lon": 127.731565
-        },
-        {
-          "lat": 35.8823717,
-          "lon": 127.7315716
-        },
-        {
-          "lat": 35.8827572,
-          "lon": 127.7316289
-        }
-      ],
-      "connected_slope_ids": [
-        "unnamed",
-        "unnamed-975335079"
       ],
       "connected_lift_ids": []
     },
@@ -551,36 +439,6 @@
       "connected_slope_ids": [
         "unnamed",
         "unnamed-97533508303"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-97533508303",
-      "name": "unnamed-97533508303",
-      "name_i18n": {},
-      "type": "run",
-      "length_m": 70.9,
-      "coordinates": [
-        {
-          "lat": 35.868419,
-          "lon": 127.75159
-        },
-        {
-          "lat": 35.868518,
-          "lon": 127.751822
-        },
-        {
-          "lat": 35.868617,
-          "lon": 127.752054
-        },
-        {
-          "lat": 35.868717,
-          "lon": 127.752286
-        }
-      ],
-      "connected_slope_ids": [
-        "unnamed",
-        "unnamed-97533508300"
       ],
       "connected_lift_ids": []
     },
@@ -1161,6 +1019,18 @@
       "max_angle_deg": 26.565051177077986,
       "coordinates": [
         {
+          "lat": 35.8819717,
+          "lon": 127.7316909
+        },
+        {
+          "lat": 35.8823275,
+          "lon": 127.731565
+        },
+        {
+          "lat": 35.8823717,
+          "lon": 127.7315716
+        },
+        {
           "lat": 35.8827572,
           "lon": 127.7316289
         },
@@ -1204,7 +1074,12 @@
           "lat": 35.8882207,
           "lon": 127.7350052
         }
-      ]
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "raiders-higher-zone",
