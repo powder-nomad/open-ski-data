@@ -3196,6 +3196,38 @@
       "from": "unnamed-1427700388",
       "to": "hip-hop-no-2",
       "at": "2026-12-02"
+    },
+    {
+      "seq": 398,
+      "kind": "slope",
+      "place_slug": "muju",
+      "from": "unnamed-975335078",
+      "to": "yamaga",
+      "at": "2026-12-03"
+    },
+    {
+      "seq": 399,
+      "kind": "lift",
+      "place_slug": "eden-valley",
+      "from": "unnamed-295407268",
+      "to": "eden",
+      "at": "2026-12-03"
+    },
+    {
+      "seq": 400,
+      "kind": "lift",
+      "place_slug": "eden-valley",
+      "from": "unnamed-295407272",
+      "to": "adam",
+      "at": "2026-12-03"
+    },
+    {
+      "seq": 401,
+      "kind": "lift",
+      "place_slug": "eden-valley",
+      "from": "unnamed-295407274",
+      "to": "valley",
+      "at": "2026-12-03"
     }
   ]
 }

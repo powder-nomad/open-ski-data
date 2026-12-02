@@ -77,7 +77,7 @@
   "edges": [
     {
       "id": "e-295407261-2991171463",
-      "slope_id": null,
+      "slope_id": "uranus",
       "kind": "slope",
       "difficulty": "intermediate",
       "from": "n-2991171463",
@@ -184,7 +184,7 @@
     },
     {
       "id": "e-295407268-2991174409",
-      "lift_id": "unnamed-295407268",
+      "lift_id": "eden",
       "kind": "lift",
       "from": "n-2991174409",
       "to": "n-2991174333",
@@ -229,7 +229,7 @@
     },
     {
       "id": "e-295407271-2991171484",
-      "slope_id": null,
+      "slope_id": "mercury",
       "kind": "slope",
       "difficulty": "advanced",
       "from": "n-2991171484",
@@ -275,7 +275,7 @@
     },
     {
       "id": "e-295407272-2991174405",
-      "lift_id": "unnamed-295407272",
+      "lift_id": "adam",
       "kind": "lift",
       "from": "n-2991174405",
       "to": "n-2991171463",
@@ -335,7 +335,7 @@
     },
     {
       "id": "e-295407273-2991171484",
-      "slope_id": null,
+      "slope_id": "venus",
       "kind": "slope",
       "difficulty": "advanced",
       "from": "n-2991171484",
@@ -386,7 +386,7 @@
     },
     {
       "id": "e-295407274-2991174406",
-      "lift_id": "unnamed-295407274",
+      "lift_id": "valley",
       "kind": "lift",
       "from": "n-2991174406",
       "to": "n-2991171484",
@@ -441,7 +441,7 @@
     },
     {
       "id": "e-295407275-2991171463",
-      "slope_id": null,
+      "slope_id": "jupiter",
       "kind": "slope",
       "difficulty": "intermediate",
       "from": "n-2991171463",
@@ -502,7 +502,7 @@
     },
     {
       "id": "e-295407277-2991171463",
-      "slope_id": null,
+      "slope_id": "saturn",
       "kind": "slope",
       "difficulty": "intermediate",
       "from": "n-2991171463",
@@ -563,7 +563,7 @@
     },
     {
       "id": "e-295407278-2991174333",
-      "slope_id": null,
+      "slope_id": "basic",
       "kind": "slope",
       "difficulty": "beginner",
       "from": "n-2991174333",

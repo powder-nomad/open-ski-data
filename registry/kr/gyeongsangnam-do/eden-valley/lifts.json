@@ -5,13 +5,17 @@
   "place_slug": "eden-valley",
   "lifts": [
     {
-      "id": "unnamed-295407268",
-      "name": "unnamed-295407268",
-      "name_i18n": {},
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 514.3,
-      "vertical_m": null,
+      "id": "eden",
+      "name": "Eden",
+      "name_i18n": {
+        "ko": "에덴",
+        "en": "Eden",
+        "ja": "エデン"
+      },
+      "capacity_per_hour": 3085,
+      "length_m": 552,
+      "seats": 6,
+      "speed_mps": 5,
       "coordinates": [
         {
           "lat": 35.428398,
@@ -119,19 +123,196 @@
           "alt_m": null
         }
       ],
-      "connected_slope_ids": [
-        "unnamed"
-      ],
-      "connected_lift_ids": []
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
-      "id": "unnamed-295407272",
-      "name": "unnamed-295407272",
-      "name_i18n": {},
+      "id": "valley",
+      "name": "Valley",
+      "name_i18n": {
+        "ko": "밸리",
+        "en": "Valley",
+        "ja": "バレー"
+      },
+      "capacity_per_hour": 3085,
+      "length_m": 847,
+      "seats": 6,
+      "speed_mps": 5,
+      "coordinates": [
+        {
+          "lat": 35.428325,
+          "lon": 128.985061,
+          "alt_m": null
+        },
+        {
+          "lat": 35.428098,
+          "lon": 128.985172,
+          "alt_m": null
+        },
+        {
+          "lat": 35.427871,
+          "lon": 128.985284,
+          "alt_m": null
+        },
+        {
+          "lat": 35.427643,
+          "lon": 128.985395,
+          "alt_m": null
+        },
+        {
+          "lat": 35.427416,
+          "lon": 128.985507,
+          "alt_m": null
+        },
+        {
+          "lat": 35.427189,
+          "lon": 128.985619,
+          "alt_m": null
+        },
+        {
+          "lat": 35.426976,
+          "lon": 128.985736,
+          "alt_m": null
+        },
+        {
+          "lat": 35.426764,
+          "lon": 128.985853,
+          "alt_m": null
+        },
+        {
+          "lat": 35.426551,
+          "lon": 128.98597,
+          "alt_m": null
+        },
+        {
+          "lat": 35.426338,
+          "lon": 128.986088,
+          "alt_m": null
+        },
+        {
+          "lat": 35.426125,
+          "lon": 128.986205,
+          "alt_m": null
+        },
+        {
+          "lat": 35.425912,
+          "lon": 128.986322,
+          "alt_m": null
+        },
+        {
+          "lat": 35.425676,
+          "lon": 128.986452,
+          "alt_m": null
+        },
+        {
+          "lat": 35.42544,
+          "lon": 128.986582,
+          "alt_m": null
+        },
+        {
+          "lat": 35.425204,
+          "lon": 128.986713,
+          "alt_m": null
+        },
+        {
+          "lat": 35.424963,
+          "lon": 128.986845,
+          "alt_m": null
+        },
+        {
+          "lat": 35.424723,
+          "lon": 128.986978,
+          "alt_m": null
+        },
+        {
+          "lat": 35.424482,
+          "lon": 128.98711,
+          "alt_m": null
+        },
+        {
+          "lat": 35.424242,
+          "lon": 128.987243,
+          "alt_m": null
+        },
+        {
+          "lat": 35.424026,
+          "lon": 128.987362,
+          "alt_m": null
+        },
+        {
+          "lat": 35.423809,
+          "lon": 128.987481,
+          "alt_m": null
+        },
+        {
+          "lat": 35.423593,
+          "lon": 128.9876,
+          "alt_m": null
+        },
+        {
+          "lat": 35.423377,
+          "lon": 128.987719,
+          "alt_m": null
+        },
+        {
+          "lat": 35.423161,
+          "lon": 128.987839,
+          "alt_m": null
+        },
+        {
+          "lat": 35.422919,
+          "lon": 128.987972,
+          "alt_m": null
+        },
+        {
+          "lat": 35.422677,
+          "lon": 128.988105,
+          "alt_m": null
+        },
+        {
+          "lat": 35.422436,
+          "lon": 128.988238,
+          "alt_m": null
+        },
+        {
+          "lat": 35.422194,
+          "lon": 128.988371,
+          "alt_m": null
+        },
+        {
+          "lat": 35.422013,
+          "lon": 128.988471,
+          "alt_m": null
+        },
+        {
+          "lat": 35.421832,
+          "lon": 128.988571,
+          "alt_m": null
+        }
+      ],
       "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 968.3,
-      "vertical_m": null,
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "adam",
+      "name": "Adam",
+      "name_i18n": {
+        "ko": "아담",
+        "en": "Adam",
+        "ja": "ジャアダアム"
+      },
+      "capacity_per_hour": 3085,
+      "length_m": 996,
+      "seats": 6,
+      "speed_mps": 5,
       "coordinates": [
         {
           "lat": 35.428281,
@@ -319,214 +500,12 @@
           "alt_m": null
         }
       ],
-      "connected_slope_ids": [
-        "unnamed"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-295407274",
-      "name": "unnamed-295407274",
-      "name_i18n": {},
       "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 789,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 35.428325,
-          "lon": 128.985061,
-          "alt_m": null
-        },
-        {
-          "lat": 35.428098,
-          "lon": 128.985172,
-          "alt_m": null
-        },
-        {
-          "lat": 35.427871,
-          "lon": 128.985284,
-          "alt_m": null
-        },
-        {
-          "lat": 35.427643,
-          "lon": 128.985395,
-          "alt_m": null
-        },
-        {
-          "lat": 35.427416,
-          "lon": 128.985507,
-          "alt_m": null
-        },
-        {
-          "lat": 35.427189,
-          "lon": 128.985619,
-          "alt_m": null
-        },
-        {
-          "lat": 35.426976,
-          "lon": 128.985736,
-          "alt_m": null
-        },
-        {
-          "lat": 35.426764,
-          "lon": 128.985853,
-          "alt_m": null
-        },
-        {
-          "lat": 35.426551,
-          "lon": 128.98597,
-          "alt_m": null
-        },
-        {
-          "lat": 35.426338,
-          "lon": 128.986088,
-          "alt_m": null
-        },
-        {
-          "lat": 35.426125,
-          "lon": 128.986205,
-          "alt_m": null
-        },
-        {
-          "lat": 35.425912,
-          "lon": 128.986322,
-          "alt_m": null
-        },
-        {
-          "lat": 35.425676,
-          "lon": 128.986452,
-          "alt_m": null
-        },
-        {
-          "lat": 35.42544,
-          "lon": 128.986582,
-          "alt_m": null
-        },
-        {
-          "lat": 35.425204,
-          "lon": 128.986713,
-          "alt_m": null
-        },
-        {
-          "lat": 35.424963,
-          "lon": 128.986845,
-          "alt_m": null
-        },
-        {
-          "lat": 35.424723,
-          "lon": 128.986978,
-          "alt_m": null
-        },
-        {
-          "lat": 35.424482,
-          "lon": 128.98711,
-          "alt_m": null
-        },
-        {
-          "lat": 35.424242,
-          "lon": 128.987243,
-          "alt_m": null
-        },
-        {
-          "lat": 35.424026,
-          "lon": 128.987362,
-          "alt_m": null
-        },
-        {
-          "lat": 35.423809,
-          "lon": 128.987481,
-          "alt_m": null
-        },
-        {
-          "lat": 35.423593,
-          "lon": 128.9876,
-          "alt_m": null
-        },
-        {
-          "lat": 35.423377,
-          "lon": 128.987719,
-          "alt_m": null
-        },
-        {
-          "lat": 35.423161,
-          "lon": 128.987839,
-          "alt_m": null
-        },
-        {
-          "lat": 35.422919,
-          "lon": 128.987972,
-          "alt_m": null
-        },
-        {
-          "lat": 35.422677,
-          "lon": 128.988105,
-          "alt_m": null
-        },
-        {
-          "lat": 35.422436,
-          "lon": 128.988238,
-          "alt_m": null
-        },
-        {
-          "lat": 35.422194,
-          "lon": 128.988371,
-          "alt_m": null
-        },
-        {
-          "lat": 35.422013,
-          "lon": 128.988471,
-          "alt_m": null
-        },
-        {
-          "lat": 35.421832,
-          "lon": 128.988571,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [
-        "unnamed"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "eden",
-      "name": "Eden",
-      "name_i18n": {
-        "ko": "에덴",
-        "en": "Eden",
-        "ja": "エデン"
-      },
-      "capacity_per_hour": 3085,
-      "length_m": 552,
-      "seats": 6,
-      "speed_mps": 5
-    },
-    {
-      "id": "valley",
-      "name": "Valley",
-      "name_i18n": {
-        "ko": "밸리",
-        "en": "Valley",
-        "ja": "バレー"
-      },
-      "capacity_per_hour": 3085,
-      "length_m": 847,
-      "seats": 6,
-      "speed_mps": 5
-    },
-    {
-      "id": "adam",
-      "name": "Adam",
-      "name_i18n": {
-        "ko": "아담",
-        "en": "Adam",
-        "ja": "ジャアダアム"
-      },
-      "capacity_per_hour": 3085,
-      "length_m": 996,
-      "seats": 6,
-      "speed_mps": 5
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     }
   ]
 }
