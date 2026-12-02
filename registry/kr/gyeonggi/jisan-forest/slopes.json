@@ -1,7 +1,0 @@
-{
-  "$schema": "../../../../schemas/slope.schema.json",
-  "country_code": "kr",
-  "region_slug": "gyeonggi",
-  "place_slug": "jisan-forest",
-  "slopes": []
-}

@@ -12,6 +12,12 @@
       "from": "niseko-united",
       "to": "niseko-grand-hirafu",
       "at": "2026-10-06"
+    },
+    {
+      "seq": 3,
+      "from": "jisan-forest",
+      "to": "jisan",
+      "at": "2026-12-02"
     }
   ],
   "items": [
@@ -3173,6 +3179,22 @@
       "place_slug": "vivaldi-park",
       "from": "unnamed-1427700386",
       "to": "rock",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 396,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700389",
+      "to": "hip-hop-no-1",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 397,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700388",
+      "to": "hip-hop-no-2",
       "at": "2026-12-02"
     }
   ]
