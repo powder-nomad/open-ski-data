@@ -5,237 +5,6 @@
   "place_slug": "vivaldi-park",
   "lifts": [
     {
-      "id": "unnamed-1427700388",
-      "name": "unnamed-1427700388",
-      "name_i18n": {},
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 581.2,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 37.644059,
-          "lon": 127.68214,
-          "alt_m": null
-        },
-        {
-          "lat": 37.643816,
-          "lon": 127.682261,
-          "alt_m": null
-        },
-        {
-          "lat": 37.643573,
-          "lon": 127.682383,
-          "alt_m": null
-        },
-        {
-          "lat": 37.64333,
-          "lon": 127.682504,
-          "alt_m": null
-        },
-        {
-          "lat": 37.643087,
-          "lon": 127.682625,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642844,
-          "lon": 127.682746,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642601,
-          "lon": 127.682868,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642358,
-          "lon": 127.682989,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642115,
-          "lon": 127.68311,
-          "alt_m": null
-        },
-        {
-          "lat": 37.641871,
-          "lon": 127.683231,
-          "alt_m": null
-        },
-        {
-          "lat": 37.641628,
-          "lon": 127.683352,
-          "alt_m": null
-        },
-        {
-          "lat": 37.641385,
-          "lon": 127.683474,
-          "alt_m": null
-        },
-        {
-          "lat": 37.641142,
-          "lon": 127.683595,
-          "alt_m": null
-        },
-        {
-          "lat": 37.640899,
-          "lon": 127.683716,
-          "alt_m": null
-        },
-        {
-          "lat": 37.640656,
-          "lon": 127.683837,
-          "alt_m": null
-        },
-        {
-          "lat": 37.640413,
-          "lon": 127.683959,
-          "alt_m": null
-        },
-        {
-          "lat": 37.64017,
-          "lon": 127.68408,
-          "alt_m": null
-        },
-        {
-          "lat": 37.639927,
-          "lon": 127.684201,
-          "alt_m": null
-        },
-        {
-          "lat": 37.639684,
-          "lon": 127.684322,
-          "alt_m": null
-        },
-        {
-          "lat": 37.639441,
-          "lon": 127.684443,
-          "alt_m": null
-        },
-        {
-          "lat": 37.639198,
-          "lon": 127.684565,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-1427700389",
-      "name": "unnamed-1427700389",
-      "name_i18n": {},
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 554,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 37.643987,
-          "lon": 127.682016,
-          "alt_m": null
-        },
-        {
-          "lat": 37.643743,
-          "lon": 127.682136,
-          "alt_m": null
-        },
-        {
-          "lat": 37.643499,
-          "lon": 127.682257,
-          "alt_m": null
-        },
-        {
-          "lat": 37.643254,
-          "lon": 127.682377,
-          "alt_m": null
-        },
-        {
-          "lat": 37.64301,
-          "lon": 127.682498,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642766,
-          "lon": 127.682618,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642522,
-          "lon": 127.682739,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642277,
-          "lon": 127.682859,
-          "alt_m": null
-        },
-        {
-          "lat": 37.642033,
-          "lon": 127.68298,
-          "alt_m": null
-        },
-        {
-          "lat": 37.641789,
-          "lon": 127.6831,
-          "alt_m": null
-        },
-        {
-          "lat": 37.641544,
-          "lon": 127.683221,
-          "alt_m": null
-        },
-        {
-          "lat": 37.6413,
-          "lon": 127.683341,
-          "alt_m": null
-        },
-        {
-          "lat": 37.641056,
-          "lon": 127.683462,
-          "alt_m": null
-        },
-        {
-          "lat": 37.640812,
-          "lon": 127.683582,
-          "alt_m": null
-        },
-        {
-          "lat": 37.640567,
-          "lon": 127.683703,
-          "alt_m": null
-        },
-        {
-          "lat": 37.640323,
-          "lon": 127.683823,
-          "alt_m": null
-        },
-        {
-          "lat": 37.640079,
-          "lon": 127.683944,
-          "alt_m": null
-        },
-        {
-          "lat": 37.639835,
-          "lon": 127.684064,
-          "alt_m": null
-        },
-        {
-          "lat": 37.63959,
-          "lon": 127.684185,
-          "alt_m": null
-        },
-        {
-          "lat": 37.639346,
-          "lon": 127.684305,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
-    },
-    {
       "id": "ballad-no-1",
       "name": "Ballad no.1",
       "name_i18n": {
@@ -629,7 +398,115 @@
       "capacity_per_hour": 1800,
       "length_m": 552,
       "seats": 4,
-      "cabin_count": 74
+      "cabin_count": 74,
+      "coordinates": [
+        {
+          "lat": 37.643987,
+          "lon": 127.682016,
+          "alt_m": null
+        },
+        {
+          "lat": 37.643743,
+          "lon": 127.682136,
+          "alt_m": null
+        },
+        {
+          "lat": 37.643499,
+          "lon": 127.682257,
+          "alt_m": null
+        },
+        {
+          "lat": 37.643254,
+          "lon": 127.682377,
+          "alt_m": null
+        },
+        {
+          "lat": 37.64301,
+          "lon": 127.682498,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642766,
+          "lon": 127.682618,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642522,
+          "lon": 127.682739,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642277,
+          "lon": 127.682859,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642033,
+          "lon": 127.68298,
+          "alt_m": null
+        },
+        {
+          "lat": 37.641789,
+          "lon": 127.6831,
+          "alt_m": null
+        },
+        {
+          "lat": 37.641544,
+          "lon": 127.683221,
+          "alt_m": null
+        },
+        {
+          "lat": 37.6413,
+          "lon": 127.683341,
+          "alt_m": null
+        },
+        {
+          "lat": 37.641056,
+          "lon": 127.683462,
+          "alt_m": null
+        },
+        {
+          "lat": 37.640812,
+          "lon": 127.683582,
+          "alt_m": null
+        },
+        {
+          "lat": 37.640567,
+          "lon": 127.683703,
+          "alt_m": null
+        },
+        {
+          "lat": 37.640323,
+          "lon": 127.683823,
+          "alt_m": null
+        },
+        {
+          "lat": 37.640079,
+          "lon": 127.683944,
+          "alt_m": null
+        },
+        {
+          "lat": 37.639835,
+          "lon": 127.684064,
+          "alt_m": null
+        },
+        {
+          "lat": 37.63959,
+          "lon": 127.684185,
+          "alt_m": null
+        },
+        {
+          "lat": 37.639346,
+          "lon": 127.684305,
+          "alt_m": null
+        }
+      ],
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
     },
     {
       "id": "hip-hop-no-2",
@@ -642,7 +519,120 @@
       "capacity_per_hour": 1800,
       "length_m": 582,
       "seats": 4,
-      "cabin_count": 76
+      "cabin_count": 76,
+      "coordinates": [
+        {
+          "lat": 37.644059,
+          "lon": 127.68214,
+          "alt_m": null
+        },
+        {
+          "lat": 37.643816,
+          "lon": 127.682261,
+          "alt_m": null
+        },
+        {
+          "lat": 37.643573,
+          "lon": 127.682383,
+          "alt_m": null
+        },
+        {
+          "lat": 37.64333,
+          "lon": 127.682504,
+          "alt_m": null
+        },
+        {
+          "lat": 37.643087,
+          "lon": 127.682625,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642844,
+          "lon": 127.682746,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642601,
+          "lon": 127.682868,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642358,
+          "lon": 127.682989,
+          "alt_m": null
+        },
+        {
+          "lat": 37.642115,
+          "lon": 127.68311,
+          "alt_m": null
+        },
+        {
+          "lat": 37.641871,
+          "lon": 127.683231,
+          "alt_m": null
+        },
+        {
+          "lat": 37.641628,
+          "lon": 127.683352,
+          "alt_m": null
+        },
+        {
+          "lat": 37.641385,
+          "lon": 127.683474,
+          "alt_m": null
+        },
+        {
+          "lat": 37.641142,
+          "lon": 127.683595,
+          "alt_m": null
+        },
+        {
+          "lat": 37.640899,
+          "lon": 127.683716,
+          "alt_m": null
+        },
+        {
+          "lat": 37.640656,
+          "lon": 127.683837,
+          "alt_m": null
+        },
+        {
+          "lat": 37.640413,
+          "lon": 127.683959,
+          "alt_m": null
+        },
+        {
+          "lat": 37.64017,
+          "lon": 127.68408,
+          "alt_m": null
+        },
+        {
+          "lat": 37.639927,
+          "lon": 127.684201,
+          "alt_m": null
+        },
+        {
+          "lat": 37.639684,
+          "lon": 127.684322,
+          "alt_m": null
+        },
+        {
+          "lat": 37.639441,
+          "lon": 127.684443,
+          "alt_m": null
+        },
+        {
+          "lat": 37.639198,
+          "lon": 127.684565,
+          "alt_m": null
+        }
+      ],
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
     },
     {
       "id": "techno",
