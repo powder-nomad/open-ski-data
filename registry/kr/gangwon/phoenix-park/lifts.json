@@ -5,15 +5,15 @@
   "place_slug": "phoenix-park",
   "lifts": [
     {
-      "id": "unnamed",
-      "name": "펭귄리프트",
+      "id": "penguin",
+      "name": "Penguin",
       "name_i18n": {
-        "en": "펭귄리프트"
+        "ko": "펭귄",
+        "en": "Penguin",
+        "ja": "ペンギン"
       },
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 611.9,
-      "vertical_m": null,
+      "length_m": 640,
+      "seats": 4,
       "coordinates": [
         {
           "lat": 37.581972,
@@ -136,382 +136,23 @@
           "alt_m": null
         }
       ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
     },
     {
-      "id": "unnamed-535362939",
-      "name": "unnamed-535362939",
-      "name_i18n": {},
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 933.2,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 37.578862,
-          "lon": 128.319583,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578711,
-          "lon": 128.319313,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578559,
-          "lon": 128.319043,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578408,
-          "lon": 128.318772,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578256,
-          "lon": 128.318502,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578139,
-          "lon": 128.318294,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578022,
-          "lon": 128.318085,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577905,
-          "lon": 128.317877,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577788,
-          "lon": 128.317668,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577638,
-          "lon": 128.317401,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577488,
-          "lon": 128.317133,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577338,
-          "lon": 128.316865,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577188,
-          "lon": 128.316598,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577038,
-          "lon": 128.31633,
-          "alt_m": null
-        },
-        {
-          "lat": 37.576899,
-          "lon": 128.316081,
-          "alt_m": null
-        },
-        {
-          "lat": 37.576759,
-          "lon": 128.315832,
-          "alt_m": null
-        },
-        {
-          "lat": 37.576619,
-          "lon": 128.315582,
-          "alt_m": null
-        },
-        {
-          "lat": 37.576479,
-          "lon": 128.315333,
-          "alt_m": null
-        },
-        {
-          "lat": 37.576363,
-          "lon": 128.315126,
-          "alt_m": null
-        },
-        {
-          "lat": 37.576247,
-          "lon": 128.314919,
-          "alt_m": null
-        },
-        {
-          "lat": 37.576131,
-          "lon": 128.314712,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575977,
-          "lon": 128.314437,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575823,
-          "lon": 128.314162,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575668,
-          "lon": 128.313887,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575514,
-          "lon": 128.313611,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57536,
-          "lon": 128.313336,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575205,
-          "lon": 128.313061,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575051,
-          "lon": 128.312786,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574897,
-          "lon": 128.312511,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574765,
-          "lon": 128.312275,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574633,
-          "lon": 128.31204,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574501,
-          "lon": 128.311804,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574369,
-          "lon": 128.311569,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574251,
-          "lon": 128.311358,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574133,
-          "lon": 128.311148,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574015,
-          "lon": 128.310938,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [
-        "valley"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-535362940",
-      "name": "unnamed-535362940",
-      "name_i18n": {},
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 835.2,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 37.581432,
-          "lon": 128.31347,
-          "alt_m": null
-        },
-        {
-          "lat": 37.581212,
-          "lon": 128.313366,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580992,
-          "lon": 128.313262,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580772,
-          "lon": 128.313157,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580552,
-          "lon": 128.313053,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580332,
-          "lon": 128.312949,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580111,
-          "lon": 128.312845,
-          "alt_m": null
-        },
-        {
-          "lat": 37.579891,
-          "lon": 128.31274,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57964,
-          "lon": 128.312621,
-          "alt_m": null
-        },
-        {
-          "lat": 37.579389,
-          "lon": 128.312503,
-          "alt_m": null
-        },
-        {
-          "lat": 37.579138,
-          "lon": 128.312384,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578887,
-          "lon": 128.312265,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578636,
-          "lon": 128.312146,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578403,
-          "lon": 128.312035,
-          "alt_m": null
-        },
-        {
-          "lat": 37.578171,
-          "lon": 128.311925,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577938,
-          "lon": 128.311815,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577705,
-          "lon": 128.311705,
-          "alt_m": null
-        },
-        {
-          "lat": 37.577473,
-          "lon": 128.311595,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57724,
-          "lon": 128.311484,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57701,
-          "lon": 128.311375,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57678,
-          "lon": 128.311266,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57655,
-          "lon": 128.311157,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57632,
-          "lon": 128.311048,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57609,
-          "lon": 128.310939,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575848,
-          "lon": 128.310825,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575607,
-          "lon": 128.310711,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575366,
-          "lon": 128.310596,
-          "alt_m": null
-        },
-        {
-          "lat": 37.575124,
-          "lon": 128.310482,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574883,
-          "lon": 128.310368,
-          "alt_m": null
-        },
-        {
-          "lat": 37.574641,
-          "lon": 128.310253,
-          "alt_m": null
-        },
-        {
-          "lat": 37.5744,
-          "lon": 128.310139,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [
-        "paradise"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-535362941",
-      "name": "unnamed-535362941",
-      "name_i18n": {},
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 925.5,
-      "vertical_m": null,
+      "id": "sparrow",
+      "name": "Sparrow",
+      "name_i18n": {
+        "ko": "스패로우",
+        "en": "Sparrow",
+        "ja": "スパロー"
+      },
+      "length_m": 935.2,
+      "seats": 4,
       "coordinates": [
         {
           "lat": 37.584599,
@@ -694,19 +335,394 @@
           "alt_m": null
         }
       ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
     },
     {
-      "id": "phoenix-pyeongchang-gondola",
-      "name": "Phoenix Pyeongchang Gondola",
+      "id": "mountain",
+      "name": "Mountain",
       "name_i18n": {
-        "en": "Phoenix Pyeongchang Gondola"
+        "ko": "도도",
+        "en": "Mountain",
+        "ja": "ドードー"
       },
-      "type": "gondola",
-      "capacity_per_hour": null,
-      "length_m": 1625.7,
-      "vertical_m": null,
+      "length_m": 295.9,
+      "seats": 4
+    },
+    {
+      "id": "hawk",
+      "name": "Hawk",
+      "name_i18n": {
+        "ko": "호크",
+        "en": "Hawk",
+        "ja": "ハオタウ"
+      },
+      "length_m": 627.4,
+      "seats": 6,
+      "coordinates": [
+        {
+          "lat": 37.583751,
+          "lon": 128.323614,
+          "alt_m": null
+        },
+        {
+          "lat": 37.583586,
+          "lon": 128.323411,
+          "alt_m": null
+        },
+        {
+          "lat": 37.583421,
+          "lon": 128.323209,
+          "alt_m": null
+        },
+        {
+          "lat": 37.583256,
+          "lon": 128.323006,
+          "alt_m": null
+        },
+        {
+          "lat": 37.583092,
+          "lon": 128.322803,
+          "alt_m": null
+        },
+        {
+          "lat": 37.582906,
+          "lon": 128.322574,
+          "alt_m": null
+        },
+        {
+          "lat": 37.582721,
+          "lon": 128.322346,
+          "alt_m": null
+        },
+        {
+          "lat": 37.582535,
+          "lon": 128.322117,
+          "alt_m": null
+        },
+        {
+          "lat": 37.582349,
+          "lon": 128.321889,
+          "alt_m": null
+        },
+        {
+          "lat": 37.582164,
+          "lon": 128.32166,
+          "alt_m": null
+        },
+        {
+          "lat": 37.581978,
+          "lon": 128.321432,
+          "alt_m": null
+        },
+        {
+          "lat": 37.581815,
+          "lon": 128.321231,
+          "alt_m": null
+        },
+        {
+          "lat": 37.581652,
+          "lon": 128.32103,
+          "alt_m": null
+        },
+        {
+          "lat": 37.581489,
+          "lon": 128.32083,
+          "alt_m": null
+        },
+        {
+          "lat": 37.581301,
+          "lon": 128.320598,
+          "alt_m": null
+        },
+        {
+          "lat": 37.581113,
+          "lon": 128.320366,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580925,
+          "lon": 128.320135,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580767,
+          "lon": 128.31994,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580609,
+          "lon": 128.319746,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580451,
+          "lon": 128.319552,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580293,
+          "lon": 128.319357,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580101,
+          "lon": 128.319121,
+          "alt_m": null
+        },
+        {
+          "lat": 37.579909,
+          "lon": 128.318884,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57974,
+          "lon": 128.318676,
+          "alt_m": null
+        }
+      ],
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "name_i18n": {
+        "ko": "도브",
+        "en": "Dove",
+        "ja": "ダオバウ"
+      },
+      "length_m": 529.5,
+      "seats": 4
+    },
+    {
+      "id": "falcon",
+      "name": "Falcon",
+      "name_i18n": {
+        "ko": "팔콘",
+        "en": "Falcon",
+        "ja": "ファルコン"
+      },
+      "length_m": 934,
+      "seats": 6
+    },
+    {
+      "id": "eagle",
+      "name": "Eagle",
+      "name_i18n": {
+        "ko": "이글",
+        "en": "Eagle",
+        "ja": "イーグル"
+      },
+      "length_m": 1006.7,
+      "seats": 4,
+      "coordinates": [
+        {
+          "lat": 37.578862,
+          "lon": 128.319583,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578711,
+          "lon": 128.319313,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578559,
+          "lon": 128.319043,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578408,
+          "lon": 128.318772,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578256,
+          "lon": 128.318502,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578139,
+          "lon": 128.318294,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578022,
+          "lon": 128.318085,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577905,
+          "lon": 128.317877,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577788,
+          "lon": 128.317668,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577638,
+          "lon": 128.317401,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577488,
+          "lon": 128.317133,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577338,
+          "lon": 128.316865,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577188,
+          "lon": 128.316598,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577038,
+          "lon": 128.31633,
+          "alt_m": null
+        },
+        {
+          "lat": 37.576899,
+          "lon": 128.316081,
+          "alt_m": null
+        },
+        {
+          "lat": 37.576759,
+          "lon": 128.315832,
+          "alt_m": null
+        },
+        {
+          "lat": 37.576619,
+          "lon": 128.315582,
+          "alt_m": null
+        },
+        {
+          "lat": 37.576479,
+          "lon": 128.315333,
+          "alt_m": null
+        },
+        {
+          "lat": 37.576363,
+          "lon": 128.315126,
+          "alt_m": null
+        },
+        {
+          "lat": 37.576247,
+          "lon": 128.314919,
+          "alt_m": null
+        },
+        {
+          "lat": 37.576131,
+          "lon": 128.314712,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575977,
+          "lon": 128.314437,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575823,
+          "lon": 128.314162,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575668,
+          "lon": 128.313887,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575514,
+          "lon": 128.313611,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57536,
+          "lon": 128.313336,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575205,
+          "lon": 128.313061,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575051,
+          "lon": 128.312786,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574897,
+          "lon": 128.312511,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574765,
+          "lon": 128.312275,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574633,
+          "lon": 128.31204,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574501,
+          "lon": 128.311804,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574369,
+          "lon": 128.311569,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574251,
+          "lon": 128.311358,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574133,
+          "lon": 128.311148,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574015,
+          "lon": 128.310938,
+          "alt_m": null
+        }
+      ],
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "gondola",
+      "name": "Gondola",
+      "name_i18n": {
+        "ko": "곤돌라",
+        "en": "Gondola",
+        "ja": "ゴンドラ"
+      },
+      "length_m": 1683,
+      "seats": 8,
       "coordinates": [
         {
           "lat": 37.583608,
@@ -1014,231 +1030,12 @@
           "alt_m": null
         }
       ],
-      "connected_slope_ids": [],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "unnamed-535363648",
-      "name": "unnamed-535363648",
-      "name_i18n": {},
-      "type": "chair_lift",
-      "capacity_per_hour": null,
-      "length_m": 623.1,
-      "vertical_m": null,
-      "coordinates": [
-        {
-          "lat": 37.583751,
-          "lon": 128.323614,
-          "alt_m": null
-        },
-        {
-          "lat": 37.583586,
-          "lon": 128.323411,
-          "alt_m": null
-        },
-        {
-          "lat": 37.583421,
-          "lon": 128.323209,
-          "alt_m": null
-        },
-        {
-          "lat": 37.583256,
-          "lon": 128.323006,
-          "alt_m": null
-        },
-        {
-          "lat": 37.583092,
-          "lon": 128.322803,
-          "alt_m": null
-        },
-        {
-          "lat": 37.582906,
-          "lon": 128.322574,
-          "alt_m": null
-        },
-        {
-          "lat": 37.582721,
-          "lon": 128.322346,
-          "alt_m": null
-        },
-        {
-          "lat": 37.582535,
-          "lon": 128.322117,
-          "alt_m": null
-        },
-        {
-          "lat": 37.582349,
-          "lon": 128.321889,
-          "alt_m": null
-        },
-        {
-          "lat": 37.582164,
-          "lon": 128.32166,
-          "alt_m": null
-        },
-        {
-          "lat": 37.581978,
-          "lon": 128.321432,
-          "alt_m": null
-        },
-        {
-          "lat": 37.581815,
-          "lon": 128.321231,
-          "alt_m": null
-        },
-        {
-          "lat": 37.581652,
-          "lon": 128.32103,
-          "alt_m": null
-        },
-        {
-          "lat": 37.581489,
-          "lon": 128.32083,
-          "alt_m": null
-        },
-        {
-          "lat": 37.581301,
-          "lon": 128.320598,
-          "alt_m": null
-        },
-        {
-          "lat": 37.581113,
-          "lon": 128.320366,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580925,
-          "lon": 128.320135,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580767,
-          "lon": 128.31994,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580609,
-          "lon": 128.319746,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580451,
-          "lon": 128.319552,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580293,
-          "lon": 128.319357,
-          "alt_m": null
-        },
-        {
-          "lat": 37.580101,
-          "lon": 128.319121,
-          "alt_m": null
-        },
-        {
-          "lat": 37.579909,
-          "lon": 128.318884,
-          "alt_m": null
-        },
-        {
-          "lat": 37.57974,
-          "lon": 128.318676,
-          "alt_m": null
-        }
-      ],
-      "connected_slope_ids": [
-        "hawk-2"
-      ],
-      "connected_lift_ids": []
-    },
-    {
-      "id": "penguin",
-      "name": "Penguin",
-      "name_i18n": {
-        "ko": "펭귄",
-        "en": "Penguin",
-        "ja": "ペンギン"
-      },
-      "length_m": 640,
-      "seats": 4
-    },
-    {
-      "id": "sparrow",
-      "name": "Sparrow",
-      "name_i18n": {
-        "ko": "스패로우",
-        "en": "Sparrow",
-        "ja": "スパロー"
-      },
-      "length_m": 935.2,
-      "seats": 4
-    },
-    {
-      "id": "mountain",
-      "name": "Mountain",
-      "name_i18n": {
-        "ko": "도도",
-        "en": "Mountain",
-        "ja": "ドードー"
-      },
-      "length_m": 295.9,
-      "seats": 4
-    },
-    {
-      "id": "hawk",
-      "name": "Hawk",
-      "name_i18n": {
-        "ko": "호크",
-        "en": "Hawk",
-        "ja": "ハオタウ"
-      },
-      "length_m": 627.4,
-      "seats": 6
-    },
-    {
-      "id": "dove",
-      "name": "Dove",
-      "name_i18n": {
-        "ko": "도브",
-        "en": "Dove",
-        "ja": "ダオバウ"
-      },
-      "length_m": 529.5,
-      "seats": 4
-    },
-    {
-      "id": "falcon",
-      "name": "Falcon",
-      "name_i18n": {
-        "ko": "팔콘",
-        "en": "Falcon",
-        "ja": "ファルコン"
-      },
-      "length_m": 934,
-      "seats": 6
-    },
-    {
-      "id": "eagle",
-      "name": "Eagle",
-      "name_i18n": {
-        "ko": "이글",
-        "en": "Eagle",
-        "ja": "イーグル"
-      },
-      "length_m": 1006.7,
-      "seats": 4
-    },
-    {
-      "id": "gondola",
-      "name": "Gondola",
-      "name_i18n": {
-        "ko": "곤돌라",
-        "en": "Gondola",
-        "ja": "ゴンドラ"
-      },
-      "length_m": 1683,
-      "seats": 8
+      "type": "gondola",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
     },
     {
       "id": "condor",
@@ -1249,7 +1046,170 @@
         "ja": "タオンダオル"
       },
       "length_m": 889,
-      "seats": 4
+      "seats": 4,
+      "coordinates": [
+        {
+          "lat": 37.581432,
+          "lon": 128.31347,
+          "alt_m": null
+        },
+        {
+          "lat": 37.581212,
+          "lon": 128.313366,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580992,
+          "lon": 128.313262,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580772,
+          "lon": 128.313157,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580552,
+          "lon": 128.313053,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580332,
+          "lon": 128.312949,
+          "alt_m": null
+        },
+        {
+          "lat": 37.580111,
+          "lon": 128.312845,
+          "alt_m": null
+        },
+        {
+          "lat": 37.579891,
+          "lon": 128.31274,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57964,
+          "lon": 128.312621,
+          "alt_m": null
+        },
+        {
+          "lat": 37.579389,
+          "lon": 128.312503,
+          "alt_m": null
+        },
+        {
+          "lat": 37.579138,
+          "lon": 128.312384,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578887,
+          "lon": 128.312265,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578636,
+          "lon": 128.312146,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578403,
+          "lon": 128.312035,
+          "alt_m": null
+        },
+        {
+          "lat": 37.578171,
+          "lon": 128.311925,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577938,
+          "lon": 128.311815,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577705,
+          "lon": 128.311705,
+          "alt_m": null
+        },
+        {
+          "lat": 37.577473,
+          "lon": 128.311595,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57724,
+          "lon": 128.311484,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57701,
+          "lon": 128.311375,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57678,
+          "lon": 128.311266,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57655,
+          "lon": 128.311157,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57632,
+          "lon": 128.311048,
+          "alt_m": null
+        },
+        {
+          "lat": 37.57609,
+          "lon": 128.310939,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575848,
+          "lon": 128.310825,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575607,
+          "lon": 128.310711,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575366,
+          "lon": 128.310596,
+          "alt_m": null
+        },
+        {
+          "lat": 37.575124,
+          "lon": 128.310482,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574883,
+          "lon": 128.310368,
+          "alt_m": null
+        },
+        {
+          "lat": 37.574641,
+          "lon": 128.310253,
+          "alt_m": null
+        },
+        {
+          "lat": 37.5744,
+          "lon": 128.310139,
+          "alt_m": null
+        }
+      ],
+      "type": "chair_lift",
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-02"
+      }
     }
   ]
 }

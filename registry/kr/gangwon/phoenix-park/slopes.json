@@ -534,7 +534,7 @@
         "sparrow"
       ],
       "connected_lift_ids": [
-        "unnamed-535362940"
+        "condor"
       ]
     },
     {
@@ -1195,10 +1195,10 @@
       "connected_slope_ids": [
         "fantasy",
         "penguin",
-        "unnamed"
+        "penguin"
       ],
       "connected_lift_ids": [
-        "unnamed-535362939"
+        "eagle"
       ]
     },
     {
@@ -1432,7 +1432,7 @@
       "avg_angle_deg": 19,
       "connected_slope_ids": [
         "master-s-class",
-        "unnamed"
+        "penguin"
       ],
       "connected_lift_ids": []
     },
