@@ -95,21 +95,6 @@
       "connected_lift_ids": []
     },
     {
-      "id": "whisen",
-      "name": "Whisen",
-      "name_i18n": {
-        "ko": "휘센",
-        "en": "Whisen",
-        "ja": "ウィセン"
-      },
-      "capacity_per_hour": 2400,
-      "length_m": 304,
-      "vertical_m": 304,
-      "seats": 4,
-      "cabin_count": 26,
-      "speed_mps": 5
-    },
-    {
       "id": "ixio",
       "name": "Ixio",
       "name_i18n": {
@@ -265,7 +250,14 @@
         "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03"
-      }
+      },
+      "former_names": [
+        {
+          "name": {
+            "ko": "휘슬"
+          }
+        }
+      ]
     },
     {
       "id": "gram",
@@ -275,11 +267,11 @@
         "en": "Gram",
         "ja": "グラム"
       },
-      "capacity_per_hour": 3600,
-      "length_m": 853,
-      "vertical_m": 853,
-      "seats": 6,
-      "cabin_count": 53,
+      "capacity_per_hour": 2400,
+      "length_m": 304,
+      "vertical_m": 304,
+      "seats": 4,
+      "cabin_count": 26,
       "speed_mps": 5,
       "coordinates": [
         {
@@ -353,7 +345,19 @@
         "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03"
-      }
+      },
+      "former_names": [
+        {
+          "name": {
+            "ko": "하늬"
+          }
+        },
+        {
+          "name": {
+            "ko": "휘센"
+          }
+        }
+      ]
     },
     {
       "id": "thinq",
@@ -364,10 +368,10 @@
         "ja": "シンキュー"
       },
       "capacity_per_hour": 3600,
-      "length_m": 1325,
-      "vertical_m": 1325,
+      "length_m": 853,
+      "vertical_m": 853,
       "seats": 6,
-      "cabin_count": 80,
+      "cabin_count": 53,
       "speed_mps": 5,
       "coordinates": [
         {
@@ -536,7 +540,20 @@
         "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03"
-      }
+      },
+      "former_names": [
+        {
+          "name": {
+            "ko": "제타"
+          }
+        },
+        {
+          "name": {
+            "ko": "그램"
+          },
+          "searchable": false
+        }
+      ]
     },
     {
       "id": "cnp",
@@ -729,7 +746,14 @@
         "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03"
-      }
+      },
+      "former_names": [
+        {
+          "name": {
+            "ko": "게일"
+          }
+        }
+      ]
     },
     {
       "id": "homebot",
@@ -987,7 +1011,26 @@
         "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03"
-      }
+      },
+      "length_m": 1325,
+      "capacity_per_hour": 3600,
+      "vertical_m": 1325,
+      "seats": 6,
+      "speed_mps": 5,
+      "cabin_count": 80,
+      "former_names": [
+        {
+          "name": {
+            "ko": "윈디"
+          }
+        },
+        {
+          "name": {
+            "ko": "씽큐"
+          },
+          "searchable": false
+        }
+      ]
     }
   ]
 }

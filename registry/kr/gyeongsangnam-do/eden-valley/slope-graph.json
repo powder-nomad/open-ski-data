@@ -782,6 +782,30 @@
       "provenance": {
         "source": "suggested"
       }
+    },
+    {
+      "id": "e-link-2991174395-2991174396",
+      "kind": "traverse",
+      "from": "n-2991174395",
+      "to": "n-2991174396",
+      "length_m": 44.6,
+      "geometry": [
+        {
+          "lat": 35.4278888,
+          "lng": 128.9851359,
+          "alt_m": 560.0
+        },
+        {
+          "lat": 35.427912,
+          "lng": 128.9846445,
+          "alt_m": 559.0
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     }
   ]
 }

@@ -5,12 +5,11 @@
   "place_slug": "konjiam",
   "slopes": [
     {
-      "id": "whisen",
-      "name": "Whisen",
+      "id": "gram",
+      "name": "Gram",
       "name_i18n": {
-        "ko": "휘센",
-        "en": "Whisen",
-        "ja": "ウィセン"
+        "ko": "그램",
+        "en": "Gram"
       },
       "type": "run",
       "difficulty": "beginner",
@@ -18,7 +17,19 @@
       "width_m": 74,
       "area_m2": 29743,
       "elevation_m": 60,
-      "avg_angle_deg": 7
+      "avg_angle_deg": 7,
+      "former_names": [
+        {
+          "name": {
+            "ko": "휘센"
+          }
+        }
+      ],
+      "provenance": {
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "ixio",
@@ -53,39 +64,14 @@
         "source": "osm",
         "osm_way_id": 826463998,
         "last_verified": "2026-12-03"
-      }
-    },
-    {
-      "id": "gram-1",
-      "name": "Gram 1",
-      "name_i18n": {
-        "ko": "그램1",
-        "en": "Gram 1",
-        "ja": "グラム1"
       },
-      "type": "run",
-      "difficulty": "advanced",
-      "length_m": 548,
-      "width_m": 61,
-      "area_m2": 33712,
-      "elevation_m": 171,
-      "avg_angle_deg": 17.3
-    },
-    {
-      "id": "gram-2",
-      "name": "Gram 2",
-      "name_i18n": {
-        "ko": "그램2",
-        "en": "Gram 2",
-        "ja": "グラム2"
-      },
-      "type": "run",
-      "difficulty": "intermediate",
-      "length_m": 828,
-      "width_m": 54,
-      "area_m2": 45190,
-      "elevation_m": 200,
-      "avg_angle_deg": 13.6
+      "former_names": [
+        {
+          "name": {
+            "ko": "휘슬"
+          }
+        }
+      ]
     },
     {
       "id": "thinq-1",
@@ -96,12 +82,12 @@
         "ja": "シンキュー1"
       },
       "type": "run",
-      "difficulty": "intermediate_advanced",
-      "length_m": 380,
-      "width_m": 55,
-      "area_m2": 21646,
-      "elevation_m": 104,
-      "avg_angle_deg": 14.2,
+      "difficulty": "advanced",
+      "length_m": 548,
+      "width_m": 61,
+      "area_m2": 33712,
+      "elevation_m": 171,
+      "avg_angle_deg": 17.3,
       "coordinates": [
         {
           "lat": 37.3291948,
@@ -125,10 +111,24 @@
         }
       ],
       "provenance": {
-        "source": "osm",
+        "source": "user-edit",
         "osm_way_id": 826463999,
-        "last_verified": "2026-12-03"
-      }
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
+      },
+      "former_names": [
+        {
+          "name": {
+            "ko": "제타1"
+          }
+        },
+        {
+          "name": {
+            "ko": "그램1"
+          },
+          "searchable": false
+        }
+      ]
     },
     {
       "id": "thinq-2",
@@ -139,12 +139,12 @@
         "ja": "シンキュー2"
       },
       "type": "run",
-      "difficulty": "beginner_intermediate",
-      "length_m": 1049,
-      "width_m": 55,
-      "area_m2": 54859,
-      "elevation_m": 215,
-      "avg_angle_deg": 12.9,
+      "difficulty": "intermediate",
+      "length_m": 828,
+      "width_m": 54,
+      "area_m2": 45190,
+      "elevation_m": 200,
+      "avg_angle_deg": 13.6,
       "coordinates": [
         {
           "lat": 37.3288813,
@@ -176,42 +176,24 @@
         }
       ],
       "provenance": {
-        "source": "osm",
+        "source": "user-edit",
         "osm_way_id": 469518154,
-        "last_verified": "2026-12-03"
-      }
-    },
-    {
-      "id": "thinq-3",
-      "name": "ThinQ 3",
-      "name_i18n": {
-        "ko": "씽큐3",
-        "en": "ThinQ 3",
-        "ja": "シンキュー3"
+        "last_verified": "2026-12-03",
+        "contributor": "powder-nomad"
       },
-      "type": "run",
-      "difficulty": "intermediate_advanced",
-      "length_m": 462,
-      "width_m": 68,
-      "area_m2": 25894,
-      "elevation_m": 117,
-      "avg_angle_deg": 14.2
-    },
-    {
-      "id": "thinq-br",
-      "name": "ThinQ Br",
-      "name_i18n": {
-        "ko": "씽큐Br",
-        "en": "ThinQ Br",
-        "ja": "シンキューBr"
-      },
-      "type": "run",
-      "difficulty": "advanced",
-      "length_m": 204,
-      "width_m": 31,
-      "area_m2": 6454,
-      "elevation_m": 23,
-      "avg_angle_deg": 10.9
+      "former_names": [
+        {
+          "name": {
+            "ko": "제타2"
+          }
+        },
+        {
+          "name": {
+            "ko": "그램2"
+          },
+          "searchable": false
+        }
+      ]
     },
     {
       "id": "cnp1",
@@ -262,7 +244,14 @@
         "source": "osm",
         "osm_way_id": 469518152,
         "last_verified": "2026-12-03"
-      }
+      },
+      "former_names": [
+        {
+          "name": {
+            "ko": "게일1"
+          }
+        }
+      ]
     },
     {
       "id": "cnp2",
@@ -316,7 +305,14 @@
       "provenance": {
         "source": "osm",
         "last_verified": "2026-12-03"
-      }
+      },
+      "former_names": [
+        {
+          "name": {
+            "ko": "게일2"
+          }
+        }
+      ]
     },
     {
       "id": "homebot-1",
@@ -328,7 +324,7 @@
       "type": "run",
       "difficulty": "intermediate_advanced",
       "provenance": {
-        "source": "osm",
+        "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03",
         "source_url": "https://www.lg.co.kr/media/release/8703",
@@ -351,6 +347,29 @@
           "lat": 37.3304301,
           "lon": 127.28387
         }
+      ],
+      "length_m": 380,
+      "width_m": 55,
+      "elevation_m": 104,
+      "avg_angle_deg": 14.2,
+      "area_m2": 21646,
+      "former_names": [
+        {
+          "name": {
+            "ko": "윈디1"
+          }
+        },
+        {
+          "name": {
+            "ko": "윈디2"
+          }
+        },
+        {
+          "name": {
+            "ko": "씽큐1"
+          },
+          "searchable": false
+        }
       ]
     },
     {
@@ -363,7 +382,7 @@
       "type": "run",
       "difficulty": "intermediate_advanced",
       "provenance": {
-        "source": "osm",
+        "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03",
         "source_url": "https://www.lg.co.kr/media/release/8703",
@@ -390,6 +409,24 @@
           "lat": 37.3338389,
           "lon": 127.2843837
         }
+      ],
+      "length_m": 462,
+      "width_m": 68,
+      "elevation_m": 117,
+      "avg_angle_deg": 14.2,
+      "area_m2": 25894,
+      "former_names": [
+        {
+          "name": {
+            "ko": "윈디2"
+          }
+        },
+        {
+          "name": {
+            "ko": "씽큐3"
+          },
+          "searchable": false
+        }
       ]
     },
     {
@@ -400,9 +437,9 @@
         "en": "Homebot 3"
       },
       "type": "run",
-      "difficulty": "intermediate_advanced",
+      "difficulty": "beginner_intermediate",
       "provenance": {
-        "source": "osm",
+        "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03",
         "source_url": "https://www.lg.co.kr/media/release/8703"
@@ -440,6 +477,24 @@
           "lat": 37.3370381,
           "lon": 127.2920162
         }
+      ],
+      "length_m": 1049,
+      "width_m": 55,
+      "elevation_m": 215,
+      "avg_angle_deg": 12.9,
+      "area_m2": 54859,
+      "former_names": [
+        {
+          "name": {
+            "ko": "윈디1"
+          }
+        },
+        {
+          "name": {
+            "ko": "씽큐2"
+          },
+          "searchable": false
+        }
       ]
     },
     {
@@ -450,9 +505,9 @@
         "en": "Homebot 4 Bridge"
       },
       "type": "run",
-      "difficulty": "intermediate_advanced",
+      "difficulty": "advanced",
       "provenance": {
-        "source": "osm",
+        "source": "user-edit",
         "contributor": "powder-nomad",
         "last_verified": "2026-12-03",
         "source_url": "https://www.lg.co.kr/media/release/8703",
@@ -466,6 +521,24 @@
         {
           "lat": 37.3329477,
           "lon": 127.2888108
+        }
+      ],
+      "length_m": 204,
+      "width_m": 31,
+      "elevation_m": 23,
+      "avg_angle_deg": 10.9,
+      "area_m2": 6454,
+      "former_names": [
+        {
+          "name": {
+            "ko": "윈디브릿지"
+          }
+        },
+        {
+          "name": {
+            "ko": "씽큐BR"
+          },
+          "searchable": false
         }
       ]
     }

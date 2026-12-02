@@ -23,6 +23,24 @@
             "type": "string",
             "description": "Canonical English name; fallback when name_i18n lacks the caller's locale."
           },
+          "closed": {
+            "type": "boolean",
+            "description": "Out of service: the lift is kept for its history and name but no longer runs. Consumers should not route over it. Absent means open."
+          },
+          "former_names": {
+            "type": "array",
+            "description": "Names this lift went by before a resort renamed it. Set searchable: false on a former name that a different current lift now uses, so search does not send riders to the wrong place.",
+            "items": {
+              "type": "object",
+              "required": ["name"],
+              "additionalProperties": false,
+              "properties": {
+                "name": { "type": "object", "patternProperties": { "^[a-z]{2}$": { "type": "string" } }, "additionalProperties": false },
+                "searchable": { "type": "boolean", "default": true },
+                "until": { "type": "string", "description": "Last season the name was used, e.g. 2022/23, when known." }
+              }
+            }
+          },
           "name_i18n": {
             "type": "object",
             "patternProperties": { "^[a-z]{2}$": { "type": "string" } },
