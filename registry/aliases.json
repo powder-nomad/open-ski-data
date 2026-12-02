@@ -3070,6 +3070,110 @@
       "from": "unnamed-823362871",
       "to": "glory2",
       "at": "2026-12-01"
+    },
+    {
+      "seq": 383,
+      "kind": "lift",
+      "place_slug": "phoenix-park",
+      "from": "unnamed-535363648",
+      "to": "hawk",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 384,
+      "kind": "lift",
+      "place_slug": "phoenix-park",
+      "from": "unnamed-535362941",
+      "to": "sparrow",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 385,
+      "kind": "lift",
+      "place_slug": "phoenix-park",
+      "from": "unnamed",
+      "to": "penguin",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 386,
+      "kind": "lift",
+      "place_slug": "phoenix-park",
+      "from": "unnamed-535362940",
+      "to": "condor",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 387,
+      "kind": "lift",
+      "place_slug": "phoenix-park",
+      "from": "unnamed-535362939",
+      "to": "eagle",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 388,
+      "kind": "lift",
+      "place_slug": "phoenix-park",
+      "from": "phoenix-pyeongchang-gondola",
+      "to": "gondola",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 389,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700383",
+      "to": "gondola",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 390,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700393",
+      "to": "snowy-gondola",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 391,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700392",
+      "to": "jazz",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 392,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700387",
+      "to": "techno",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 393,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700390",
+      "to": "ballad-no-1",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 394,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700391",
+      "to": "ballad-no-2",
+      "at": "2026-12-02"
+    },
+    {
+      "seq": 395,
+      "kind": "lift",
+      "place_slug": "vivaldi-park",
+      "from": "unnamed-1427700386",
+      "to": "rock",
+      "at": "2026-12-02"
     }
   ]
 }
