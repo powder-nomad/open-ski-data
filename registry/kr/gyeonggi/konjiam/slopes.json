@@ -34,7 +34,26 @@
       "width_m": 76,
       "area_m2": 72539,
       "elevation_m": 119,
-      "avg_angle_deg": 10.4
+      "avg_angle_deg": 10.4,
+      "coordinates": [
+        {
+          "lat": 37.3338389,
+          "lon": 127.2843837
+        },
+        {
+          "lat": 37.3353432,
+          "lon": 127.2871277
+        },
+        {
+          "lat": 37.3371943,
+          "lon": 127.2919018
+        }
+      ],
+      "provenance": {
+        "source": "osm",
+        "osm_way_id": 826463998,
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "gram-1",
@@ -82,7 +101,34 @@
       "width_m": 55,
       "area_m2": 21646,
       "elevation_m": 104,
-      "avg_angle_deg": 14.2
+      "avg_angle_deg": 14.2,
+      "coordinates": [
+        {
+          "lat": 37.3291948,
+          "lon": 127.2810988
+        },
+        {
+          "lat": 37.3293994,
+          "lon": 127.281257
+        },
+        {
+          "lat": 37.3301627,
+          "lon": 127.2823756
+        },
+        {
+          "lat": 37.3320268,
+          "lon": 127.2826838
+        },
+        {
+          "lat": 37.3338389,
+          "lon": 127.2843837
+        }
+      ],
+      "provenance": {
+        "source": "osm",
+        "osm_way_id": 826463999,
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "thinq-2",
@@ -98,7 +144,42 @@
       "width_m": 55,
       "area_m2": 54859,
       "elevation_m": 215,
-      "avg_angle_deg": 12.9
+      "avg_angle_deg": 12.9,
+      "coordinates": [
+        {
+          "lat": 37.3288813,
+          "lon": 127.281106
+        },
+        {
+          "lat": 37.3294275,
+          "lon": 127.2805076
+        },
+        {
+          "lat": 37.3308385,
+          "lon": 127.2804142
+        },
+        {
+          "lat": 37.3319525,
+          "lon": 127.2806383
+        },
+        {
+          "lat": 37.3332893,
+          "lon": 127.2816564
+        },
+        {
+          "lat": 37.3336903,
+          "lon": 127.2826931
+        },
+        {
+          "lat": 37.3338389,
+          "lon": 127.2843837
+        }
+      ],
+      "provenance": {
+        "source": "osm",
+        "osm_way_id": 469518154,
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "thinq-3",
@@ -146,7 +227,42 @@
       "width_m": 31,
       "area_m2": 15330,
       "elevation_m": 98,
-      "avg_angle_deg": 10.9
+      "avg_angle_deg": 10.9,
+      "coordinates": [
+        {
+          "lat": 37.3286725,
+          "lon": 127.2822437
+        },
+        {
+          "lat": 37.3288556,
+          "lon": 127.2830574
+        },
+        {
+          "lat": 37.3292492,
+          "lon": 127.2839073
+        },
+        {
+          "lat": 37.3291677,
+          "lon": 127.2850667
+        },
+        {
+          "lat": 37.3295546,
+          "lon": 127.2853227
+        },
+        {
+          "lat": 37.3298957,
+          "lon": 127.2853536
+        },
+        {
+          "lat": 37.3309813,
+          "lon": 127.2849572
+        }
+      ],
+      "provenance": {
+        "source": "osm",
+        "osm_way_id": 469518152,
+        "last_verified": "2026-12-03"
+      }
     },
     {
       "id": "cnp2",
@@ -162,7 +278,196 @@
       "width_m": 66,
       "area_m2": 52870,
       "elevation_m": 239,
-      "avg_angle_deg": 14
+      "avg_angle_deg": 14,
+      "coordinates": [
+        {
+          "lat": 37.3298957,
+          "lon": 127.2853536
+        },
+        {
+          "lat": 37.3304401,
+          "lon": 127.2859672
+        },
+        {
+          "lat": 37.3311282,
+          "lon": 127.2869802
+        },
+        {
+          "lat": 37.3318708,
+          "lon": 127.2884279
+        },
+        {
+          "lat": 37.3329477,
+          "lon": 127.2888108
+        },
+        {
+          "lat": 37.3346929,
+          "lon": 127.2902118
+        },
+        {
+          "lat": 37.3361856,
+          "lon": 127.2924067
+        },
+        {
+          "lat": 37.3367499,
+          "lon": 127.2925001
+        }
+      ],
+      "provenance": {
+        "source": "osm",
+        "last_verified": "2026-12-03"
+      }
+    },
+    {
+      "id": "homebot-1",
+      "name": "Homebot 1",
+      "name_i18n": {
+        "ko": "홈봇1",
+        "en": "Homebot 1"
+      },
+      "type": "run",
+      "difficulty": "intermediate_advanced",
+      "provenance": {
+        "source": "osm",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03",
+        "source_url": "https://www.lg.co.kr/media/release/8703",
+        "osm_way_id": 826464001
+      },
+      "coordinates": [
+        {
+          "lat": 37.3288522,
+          "lon": 127.2817016
+        },
+        {
+          "lat": 37.3292126,
+          "lon": 127.2821132
+        },
+        {
+          "lat": 37.3298434,
+          "lon": 127.2830948
+        },
+        {
+          "lat": 37.3304301,
+          "lon": 127.28387
+        }
+      ]
+    },
+    {
+      "id": "homebot-2",
+      "name": "Homebot 2",
+      "name_i18n": {
+        "ko": "홈봇2",
+        "en": "Homebot 2"
+      },
+      "type": "run",
+      "difficulty": "intermediate_advanced",
+      "provenance": {
+        "source": "osm",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03",
+        "source_url": "https://www.lg.co.kr/media/release/8703",
+        "osm_way_id": 469518155
+      },
+      "coordinates": [
+        {
+          "lat": 37.3304301,
+          "lon": 127.28387
+        },
+        {
+          "lat": 37.3308608,
+          "lon": 127.2835618
+        },
+        {
+          "lat": 37.3319674,
+          "lon": 127.2837672
+        },
+        {
+          "lat": 37.3331928,
+          "lon": 127.284337
+        },
+        {
+          "lat": 37.3338389,
+          "lon": 127.2843837
+        }
+      ]
+    },
+    {
+      "id": "homebot-3",
+      "name": "Homebot 3",
+      "name_i18n": {
+        "ko": "홈봇3",
+        "en": "Homebot 3"
+      },
+      "type": "run",
+      "difficulty": "intermediate_advanced",
+      "provenance": {
+        "source": "osm",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03",
+        "source_url": "https://www.lg.co.kr/media/release/8703"
+      },
+      "coordinates": [
+        {
+          "lat": 37.3304301,
+          "lon": 127.28387
+        },
+        {
+          "lat": 37.3309813,
+          "lon": 127.2849572
+        },
+        {
+          "lat": 37.3322496,
+          "lon": 127.2860088
+        },
+        {
+          "lat": 37.3335567,
+          "lon": 127.2868961
+        },
+        {
+          "lat": 37.334277,
+          "lon": 127.2880169
+        },
+        {
+          "lat": 37.334381,
+          "lon": 127.2884653
+        },
+        {
+          "lat": 37.3362078,
+          "lon": 127.2905014
+        },
+        {
+          "lat": 37.3370381,
+          "lon": 127.2920162
+        }
+      ]
+    },
+    {
+      "id": "homebot-4-bridge",
+      "name": "Homebot 4 Bridge",
+      "name_i18n": {
+        "ko": "홈봇4 브릿지",
+        "en": "Homebot 4 Bridge"
+      },
+      "type": "run",
+      "difficulty": "intermediate_advanced",
+      "provenance": {
+        "source": "osm",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-03",
+        "source_url": "https://www.lg.co.kr/media/release/8703",
+        "osm_way_id": 826464000
+      },
+      "coordinates": [
+        {
+          "lat": 37.3322496,
+          "lon": 127.2860088
+        },
+        {
+          "lat": 37.3329477,
+          "lon": 127.2888108
+        }
+      ]
     }
   ]
 }

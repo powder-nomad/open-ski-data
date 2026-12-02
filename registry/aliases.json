@@ -3228,6 +3228,46 @@
       "from": "unnamed-295407274",
       "to": "valley",
       "at": "2026-12-03"
+    },
+    {
+      "seq": 402,
+      "kind": "lift",
+      "place_slug": "konjiam",
+      "from": "unnamed-486063094",
+      "to": "gram",
+      "at": "2026-12-03"
+    },
+    {
+      "seq": 403,
+      "kind": "lift",
+      "place_slug": "konjiam",
+      "from": "unnamed-945151678",
+      "to": "ixio",
+      "at": "2026-12-03"
+    },
+    {
+      "seq": 404,
+      "kind": "lift",
+      "place_slug": "konjiam",
+      "from": "unnamed-945151681",
+      "to": "thinq",
+      "at": "2026-12-03"
+    },
+    {
+      "seq": 405,
+      "kind": "lift",
+      "place_slug": "konjiam",
+      "from": "unnamed-94515168200",
+      "to": "cnp",
+      "at": "2026-12-03"
+    },
+    {
+      "seq": 406,
+      "kind": "lift",
+      "place_slug": "konjiam",
+      "from": "unnamed-945151680",
+      "to": "homebot",
+      "at": "2026-12-03"
     }
   ]
 }
