@@ -9148,8 +9148,9 @@
       ],
       "notes": "Recorded rides crossed from red to red-paradise here 9 times.",
       "provenance": {
-        "source": "suggested",
-        "observed_count": 9
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -9173,8 +9174,9 @@
       ],
       "notes": "Recorded rides crossed from red to pink here 8 times.",
       "provenance": {
-        "source": "suggested",
-        "observed_count": 8
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
