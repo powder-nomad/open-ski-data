@@ -1319,53 +1319,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-9630367492-13449265145",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-9630367492",
-      "to": "n-13449265145",
-      "length_m": 118.2,
-      "geometry": [
-        {
-          "lat": 37.8180924,
-          "lng": 127.5846805,
-          "alt_m": 206.0
-        },
-        {
-          "lat": 37.818865,
-          "lng": 127.5856029,
-          "alt_m": 187.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-9630367492-13449265262",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-9630367492",
-      "to": "n-13449265262",
-      "length_m": 100.6,
-      "geometry": [
-        {
-          "lat": 37.8180924,
-          "lng": 127.5846805,
-          "alt_m": 206.0
-        },
-        {
-          "lat": 37.8172621,
-          "lng": 127.5851307,
-          "alt_m": 182.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1388,30 +1344,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-9630367493-13449228056",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-9630367493",
-      "to": "n-13449228056",
-      "length_m": 58.4,
-      "geometry": [
-        {
-          "lat": 37.8148865,
-          "lng": 127.5830913,
-          "alt_m": 274.0
-        },
-        {
-          "lat": 37.8149232,
-          "lng": 127.5837542,
-          "alt_m": 251.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1434,7 +1369,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -1457,7 +1394,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1480,7 +1419,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1503,7 +1444,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1526,30 +1469,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-9630367522-13449228056",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-9630367522",
-      "to": "n-13449228056",
-      "length_m": 62.9,
-      "geometry": [
-        {
-          "lat": 37.8150825,
-          "lng": 127.5830685,
-          "alt_m": 245.0
-        },
-        {
-          "lat": 37.8149232,
-          "lng": 127.5837542,
-          "alt_m": 251.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -1572,7 +1494,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -1597,29 +1521,6 @@
       "provenance": {
         "source": "observed",
         "observed_count": 12
-      }
-    },
-    {
-      "id": "e-link-9630367522-13449265260",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-9630367522",
-      "to": "n-13449265260",
-      "length_m": 104.4,
-      "geometry": [
-        {
-          "lat": 37.8150825,
-          "lng": 127.5830685,
-          "alt_m": 245.0
-        },
-        {
-          "lat": 37.8158699,
-          "lng": 127.5837134,
-          "alt_m": 229.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
       }
     },
     {
@@ -1666,30 +1567,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-9630367523-13449228056",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-9630367523",
-      "to": "n-13449228056",
-      "length_m": 117.1,
-      "geometry": [
-        {
-          "lat": 37.8156006,
-          "lng": 127.5827359,
-          "alt_m": 245.0
-        },
-        {
-          "lat": 37.8149232,
-          "lng": 127.5837542,
-          "alt_m": 251.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -1712,7 +1592,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1740,29 +1622,6 @@
       }
     },
     {
-      "id": "e-link-9630367523-13449265260",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-9630367523",
-      "to": "n-13449265260",
-      "length_m": 91.0,
-      "geometry": [
-        {
-          "lat": 37.8156006,
-          "lng": 127.5827359,
-          "alt_m": 245.0
-        },
-        {
-          "lat": 37.8158699,
-          "lng": 127.5837134,
-          "alt_m": 229.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
       "id": "e-link-9630367523-13449271176",
       "slope_id": null,
       "kind": "traverse",
@@ -1782,7 +1641,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1805,54 +1666,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-13449169399-9630367534",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-13449169399",
-      "to": "n-9630367534",
-      "length_m": 111.2,
-      "geometry": [
-        {
-          "lat": 37.8195694,
-          "lng": 127.5889882,
-          "alt_m": 102.0
-        },
-        {
-          "lat": 37.8205672,
-          "lng": 127.5890511,
-          "alt_m": 130.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-13449169399-13449265266",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-13449169399",
-      "to": "n-13449265266",
-      "length_m": 57.5,
-      "geometry": [
-        {
-          "lat": 37.8195694,
-          "lng": 127.5889882,
-          "alt_m": 102.0
-        },
-        {
-          "lat": 37.8198712,
-          "lng": 127.5884582,
-          "alt_m": 102.0
-        }
-      ],
-      "provenance": {
-        "source": "observed",
-        "observed_count": 5
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -1875,7 +1691,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -1922,7 +1740,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -1945,7 +1765,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1968,7 +1790,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -1991,7 +1815,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2014,7 +1840,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -2037,7 +1865,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -2060,7 +1890,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2083,7 +1915,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -2154,7 +1988,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2177,7 +2013,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2200,7 +2038,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2271,7 +2111,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2294,7 +2136,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2341,7 +2185,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -2388,7 +2234,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2435,7 +2283,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2458,30 +2308,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
-      }
-    },
-    {
-      "id": "e-link-13449266141-9630367534",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-13449266141",
-      "to": "n-9630367534",
-      "length_m": 84.3,
-      "geometry": [
-        {
-          "lat": 37.8199296,
-          "lng": 127.5895674,
-          "alt_m": 92.0
-        },
-        {
-          "lat": 37.8205672,
-          "lng": 127.5890511,
-          "alt_m": 130.0
-        }
-      ],
-      "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -2600,7 +2429,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -2623,7 +2454,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2646,7 +2479,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -2669,7 +2504,9 @@
         }
       ],
       "provenance": {
-        "source": "suggested"
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     }
   ]

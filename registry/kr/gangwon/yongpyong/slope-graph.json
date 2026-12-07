@@ -9053,56 +9053,6 @@
       }
     },
     {
-      "id": "e-u-mvgvqt05-3epd",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-u-mvgvqt05-aq5m",
-      "to": "n-u-mvgvqt05-8kta",
-      "length_m": 45.5,
-      "geometry": [
-        {
-          "lat": 37.6395592,
-          "lng": 128.6829346,
-          "alt_m": 834.9
-        },
-        {
-          "lat": 37.639494,
-          "lng": 128.6824245,
-          "alt_m": 844.4
-        }
-      ],
-      "notes": "Recorded rides crossed from red-paradise to red here 13 times.",
-      "provenance": {
-        "source": "suggested",
-        "observed_count": 13
-      }
-    },
-    {
-      "id": "e-u-mvgvqt05-0ck5",
-      "slope_id": null,
-      "kind": "traverse",
-      "from": "n-u-mvgvqt05-8kta",
-      "to": "n-u-mvgvqt05-aq5m",
-      "length_m": 45.5,
-      "geometry": [
-        {
-          "lat": 37.639494,
-          "lng": 128.6824245,
-          "alt_m": 844.4
-        },
-        {
-          "lat": 37.6395592,
-          "lng": 128.6829346,
-          "alt_m": 834.9
-        }
-      ],
-      "notes": "Recorded rides crossed from red to red-paradise here 6 times.",
-      "provenance": {
-        "source": "suggested",
-        "observed_count": 6
-      }
-    },
-    {
       "id": "e-u-mvgvqt06-2dxn",
       "slope_id": null,
       "kind": "traverse",
@@ -9123,8 +9073,9 @@
       ],
       "notes": "Recorded rides crossed from red-paradise to red here 5 times.",
       "provenance": {
-        "source": "suggested",
-        "observed_count": 5
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-07"
       }
     },
     {
@@ -9148,8 +9099,9 @@
       ],
       "notes": "Recorded rides crossed from red to red-paradise here 9 times.",
       "provenance": {
-        "source": "suggested",
-        "observed_count": 9
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
@@ -9173,8 +9125,9 @@
       ],
       "notes": "Recorded rides crossed from red to pink here 8 times.",
       "provenance": {
-        "source": "suggested",
-        "observed_count": 8
+        "source": "user-edit",
+        "contributor": "powder-nomad",
+        "last_verified": "2026-12-04"
       }
     },
     {
