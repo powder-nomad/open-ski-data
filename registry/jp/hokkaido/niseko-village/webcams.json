@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "niseko-village",
+  "webcams": [
+    {
+      "label": "Upper Village Gondola",
+      "label_i18n": {
+        "en": "Upper Village Gondola",
+        "ja": "アッパービレッジ ゴンドラ",
+        "ko": "어퍼 빌리지 곤돌라"
+      },
+      "url": "https://www.youtube.com/embed/WMAL8MGGnRg",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.niseko.ne.jp/en/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Niseko Gondola Station",
+      "label_i18n": {
+        "en": "Niseko Gondola Station",
+        "ja": "ニセコゴンドラ駅",
+        "ko": "니세코 곤돌라 역"
+      },
+      "url": "https://www.youtube.com/embed/w1BuUCVYdsQ",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.niseko.ne.jp/en/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

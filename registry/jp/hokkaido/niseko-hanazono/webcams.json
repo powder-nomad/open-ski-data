@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "niseko-hanazono",
+  "webcams": [
+    {
+      "label": "Niseko HANAZONO Resort",
+      "label_i18n": {
+        "en": "Niseko HANAZONO Resort",
+        "ja": "ニセコHANAZONOリゾート",
+        "ko": "니세코 하나조노 리조트"
+      },
+      "url": "https://www.youtube.com/embed/1ksmiy6EsDo",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.niseko.ne.jp/en/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

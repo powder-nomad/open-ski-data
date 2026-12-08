@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "sapporo-teine",
+  "webcams": [
+    {
+      "label": "Highland Zone Summit",
+      "label_i18n": {
+        "en": "Highland Zone Summit",
+        "ja": "ハイランド山頂",
+        "ko": "하이랜드 정상"
+      },
+      "url": "https://www.youtube.com/embed/E1HhzY5UYAc",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://sapporo-teine.com/snow/gelande-report",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Olympia Zone Shirakaba Sunshine Course",
+      "label_i18n": {
+        "en": "Olympia Zone Shirakaba Sunshine Course",
+        "ja": "オリンピアゾーン 白樺サンシャインコース",
+        "ko": "올림피아 존 시라카바 선샤인 코스"
+      },
+      "url": "https://www.youtube.com/embed/xDwEdlGaE8U",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://sapporo-teine.com/snow/gelande-report",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Highland Zone City View Cruise",
+      "label_i18n": {
+        "en": "Highland Zone City View Cruise",
+        "ja": "ハイランドゾーン シティービュークルーズ",
+        "ko": "하이랜드 존 시티 뷰 크루즈"
+      },
+      "url": "https://sapporo-teine.com/snow/gelande-report",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://sapporo-teine.com/snow/gelande-report",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Highland Zone Paradise Slope",
+      "label_i18n": {
+        "en": "Highland Zone Paradise Slope",
+        "ja": "ハイランドゾーン パラダイスゲレンデ",
+        "ko": "하이랜드 존 파라다이스 슬로프"
+      },
+      "url": "https://sapporo-teine.com/snow/gelande-report",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://sapporo-teine.com/snow/gelande-report",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

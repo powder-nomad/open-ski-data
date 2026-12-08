@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "furano",
+  "webcams": [
+    {
+      "label": "Furano Ropeway Summit",
+      "label_i18n": {
+        "en": "Furano Ropeway Summit",
+        "ja": "富良野ロープウェー山頂",
+        "ko": "후라노 로프웨이 정상"
+      },
+      "url": "https://skiday.app/qjjomrGpZ2icbbkYBQxh/869223040349118/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/furano/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Furano Ropeway Summit Snow Depth",
+      "label_i18n": {
+        "en": "Furano Ropeway Summit Snow Depth",
+        "ja": "富良野ロープウェー山頂積雪計",
+        "ko": "후라노 로프웨이 정상 적설계"
+      },
+      "url": "https://skiday.app/qjjomrGpZ2icbbkYBQxh/865036042047983/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/furano/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

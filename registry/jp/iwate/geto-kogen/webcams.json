@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "iwate",
+  "place_slug": "geto-kogen",
+  "webcams": [
+    {
+      "label": "Geto Kogen Live Camera",
+      "label_i18n": {
+        "en": "Geto Kogen Live Camera",
+        "ja": "夏油高原ライブカメラ",
+        "ko": "게토 고원 라이브 카메라"
+      },
+      "url": "https://www.youtube.com/embed/rxjCkkyyUjs",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.youtube.com/channel/UCGzmPMu9JG-u_zK82hc_g_w/live",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

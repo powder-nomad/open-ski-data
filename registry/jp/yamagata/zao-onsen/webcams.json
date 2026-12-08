@@ -1,0 +1,143 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "yamagata",
+  "place_slug": "zao-onsen",
+  "webcams": [
+    {
+      "label": "Uenodai Parking Lot 1",
+      "label_i18n": {
+        "en": "Uenodai Parking Lot 1",
+        "ja": "上の台第一駐車場",
+        "ko": "우에노다이 제1 주차장"
+      },
+      "url": "https://www.youtube.com/embed/DnrgCsF1nAM",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Chuo Ropeway Parking Lot 1",
+      "label_i18n": {
+        "en": "Chuo Ropeway Parking Lot 1",
+        "ja": "中央ロープウェイ第1駐車場",
+        "ko": "주오 로프웨이 제1 주차장"
+      },
+      "url": "https://www.youtube.com/embed/1vhtYFrjxBw",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Zao Ropeway Yokokura Parking Lot 1",
+      "label_i18n": {
+        "en": "Zao Ropeway Yokokura Parking Lot 1",
+        "ja": "蔵王ロープウェイ横倉第1駐車場",
+        "ko": "자오 로프웨이 요코쿠라 제1 주차장"
+      },
+      "url": "https://www.youtube.com/embed/Rs4CcR79sWA",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Omori Parking Lot",
+      "label_i18n": {
+        "en": "Omori Parking Lot",
+        "ja": "大森駐車場",
+        "ko": "오모리 주차장"
+      },
+      "url": "https://www.youtube.com/embed/6cR55F-J4ps",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Uenodai Slope",
+      "label_i18n": {
+        "en": "Uenodai Slope",
+        "ja": "上の台ゲレンデ",
+        "ko": "우에노다이 슬로프"
+      },
+      "url": "https://www.youtube.com/embed/D4YiBKIsZVA",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Zao Sunrise Slope",
+      "label_i18n": {
+        "en": "Zao Sunrise Slope",
+        "ja": "蔵王サンライズゲレンデ",
+        "ko": "자오 선라이즈 슬로프"
+      },
+      "url": "https://www.youtube.com/embed/G-wKM6Dw3kA",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Chuo Slope",
+      "label_i18n": {
+        "en": "Chuo Slope",
+        "ja": "中央ゲレンデ",
+        "ko": "주오 슬로프"
+      },
+      "url": "https://www.youtube.com/embed/416KwGEjTK4",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Yokokura Slope",
+      "label_i18n": {
+        "en": "Yokokura Slope",
+        "ja": "横倉ゲレンデ",
+        "ko": "요코쿠라 슬로프"
+      },
+      "url": "https://www.youtube.com/embed/RHfXwQ-rF24",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Juhyo Kogen Station (Summit Line)",
+      "label_i18n": {
+        "en": "Juhyo Kogen Station (Summit Line)",
+        "ja": "樹氷高原駅舎（山頂線のりば）",
+        "ko": "주효고원 역사 (산정선 승강장)"
+      },
+      "url": "https://www.youtube.com/embed/rpHUbj-7pR0",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://zaomountainresort.com/live-camera-ski/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

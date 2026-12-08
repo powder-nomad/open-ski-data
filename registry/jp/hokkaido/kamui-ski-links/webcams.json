@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "kamui-ski-links",
+  "webcams": [
+    {
+      "label": "Summit",
+      "label_i18n": {
+        "en": "Summit",
+        "ja": "山頂",
+        "ko": "정상"
+      },
+      "url": "https://www.kamui-skilinks.com/api/live-camera/",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.kamui-skilinks.com/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

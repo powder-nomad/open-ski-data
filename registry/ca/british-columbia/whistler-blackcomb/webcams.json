@@ -1,0 +1,128 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "ca",
+  "region_slug": "british-columbia",
+  "place_slug": "whistler-blackcomb",
+  "webcams": [
+    {
+      "label": "Roundhouse Lodge, Whistler Mountain",
+      "label_i18n": {
+        "en": "Roundhouse Lodge, Whistler Mountain",
+        "ja": "ラウンドハウスロッジ（ウィスラーマウンテン）",
+        "ko": "라운드하우스 롯지 (휘슬러 마운틴)"
+      },
+      "url": "https://player.brownrice.com/embed/whistlerroundhouse",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Whistler Peak",
+      "label_i18n": {
+        "en": "Whistler Peak",
+        "ja": "ウィスラーピーク",
+        "ko": "휘슬러 피크"
+      },
+      "url": "https://player.brownrice.com/embed/whistlerpeak",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Rendezvous Lodge, Blackcomb Mountain",
+      "label_i18n": {
+        "en": "Rendezvous Lodge, Blackcomb Mountain",
+        "ja": "ランデブーロッジ（ブラッコムマウンテン）",
+        "ko": "랑데부 롯지 (블랙콤 마운틴)"
+      },
+      "url": "https://player.brownrice.com/embed/whistlerblackcomb",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Whistler Snow Stake",
+      "label_i18n": {
+        "en": "Whistler Snow Stake",
+        "ja": "ウィスラー積雪計",
+        "ko": "휘슬러 적설 측정봉"
+      },
+      "url": "https://player.brownrice.com/embed/whistlersnowstack",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "7th Heaven, Blackcomb Mountain",
+      "label_i18n": {
+        "en": "7th Heaven, Blackcomb Mountain",
+        "ja": "セブンスヘブン（ブラッコムマウンテン）",
+        "ko": "세븐스 헤븐 (블랙콤 마운틴)"
+      },
+      "url": "https://player.brownrice.com/embed/whistler7thheaven",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Whistler Village",
+      "label_i18n": {
+        "en": "Whistler Village",
+        "ja": "ウィスラービレッジ",
+        "ko": "휘슬러 빌리지"
+      },
+      "url": "https://player.brownrice.com/embed/whistlervillagefitz",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Blackcomb Base, Upper Village",
+      "label_i18n": {
+        "en": "Blackcomb Base, Upper Village",
+        "ja": "ブラッコムベース（アッパービレッジ）",
+        "ko": "블랙콤 베이스 (어퍼 빌리지)"
+      },
+      "url": "https://player.brownrice.com/embed/whistlervillage",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Creekside",
+      "label_i18n": {
+        "en": "Creekside",
+        "ja": "クリークサイド",
+        "ko": "크릭사이드"
+      },
+      "url": "https://player.brownrice.com/embed/whistlercreekside",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "nagano",
+  "place_slug": "shiga-kogen",
+  "webcams": [
+    {
+      "label": "Kumanoyu Ski Area",
+      "label_i18n": {
+        "en": "Kumanoyu Ski Area",
+        "ja": "熊の湯スキー場",
+        "ko": "구마노유 스키장"
+      },
+      "url": "https://www.youtube.com/embed/n4G4iQTme1g",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Higashitateyama / Nishitateyama from Hasuike",
+      "label_i18n": {
+        "en": "Higashitateyama / Nishitateyama from Hasuike",
+        "ja": "蓮池から東館山/西館山スキー場",
+        "ko": "하스이케에서 본 히가시타테야마/니시타테야마 스키장"
+      },
+      "url": "http://www.shigakogen.gr.jp/live/live_camera_tateyama.php",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Toward Higashitateyama and Nishitateyama",
+      "label_i18n": {
+        "en": "Toward Higashitateyama and Nishitateyama",
+        "ja": "東館山・西館山方面",
+        "ko": "히가시타테야마·니시타테야마 방면"
+      },
+      "url": "http://www.shigakogen.gr.jp/live/live_camera_tateyama_view.php",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Ichinose Tannenomori Okojo Ski Area",
+      "label_i18n": {
+        "en": "Ichinose Tannenomori Okojo Ski Area",
+        "ja": "一の瀬タンネの森オコジョスキー場",
+        "ko": "이치노세 탄네노모리 오코조 스키장"
+      },
+      "url": "http://www.shigakogen.gr.jp/live/live_camera_ichinose.php",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Ichinose Family Ski Area",
+      "label_i18n": {
+        "en": "Ichinose Family Ski Area",
+        "ja": "一の瀬ファミリースキー場",
+        "ko": "이치노세 패밀리 스키장"
+      },
+      "url": "http://www.shigakogen.gr.jp/live/live_camera_ichinose_ski.php",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Ichinose Family Ski Area (Front)",
+      "label_i18n": {
+        "en": "Ichinose Family Ski Area (Front)",
+        "ja": "一の瀬ファミリースキー場正面",
+        "ko": "이치노세 패밀리 스키장 정면"
+      },
+      "url": "http://www.shigakogen.gr.jp/live/live_camera_resort.php",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Mt. Yokote Summit",
+      "label_i18n": {
+        "en": "Mt. Yokote Summit",
+        "ja": "横手山山頂",
+        "ko": "요코테야마 정상"
+      },
+      "url": "http://www.yokoteyama.com/live/live3.php",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Higashitateyama Summit",
+      "label_i18n": {
+        "en": "Higashitateyama Summit",
+        "ja": "東館山山頂",
+        "ko": "히가시타테야마 정상"
+      },
+      "url": "https://skiday.app/gtfVvpbNWiUs9VUsNS6n/865036045485586/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.shigakogen.gr.jp/live/index.html",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Yakebitaiyama",
+      "label_i18n": {
+        "en": "Yakebitaiyama",
+        "ja": "志賀高原焼額山",
+        "ko": "시가고원 야케비타이야마"
+      },
+      "url": "https://skiday.app/efKoWaBJLUt0iB2XXUio/869223046911846/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/shiga/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Yakebitaiyama E1 South Trail",
+      "label_i18n": {
+        "en": "Yakebitaiyama E1 South Trail",
+        "ja": "焼額山 E1 サウスコース",
+        "ko": "야케비타이야마 E1 사우스 코스"
+      },
+      "url": "https://skiday.app/efKoWaBJLUt0iB2XXUio/860728064757482/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/shiga/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "niigata",
+  "place_slug": "naeba",
+  "webcams": [
+    {
+      "label": "Hotel Front",
+      "label_i18n": {
+        "en": "Hotel Front",
+        "ja": "ホテル前",
+        "ko": "호텔 앞"
+      },
+      "url": "https://skiday.app/qNZn0zI8wvmOV2CZ3OFY/869223047442742/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/naeba/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Daishamen Slope",
+      "label_i18n": {
+        "en": "Daishamen Slope",
+        "ja": "大斜面ゲレンデ",
+        "ko": "다이샤멘 슬로프"
+      },
+      "url": "https://skiday.app/qNZn0zI8wvmOV2CZ3OFY/869223047452949/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/naeba/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Takenokodaira Slope",
+      "label_i18n": {
+        "en": "Takenokodaira Slope",
+        "ja": "筍平ゲレンデ",
+        "ko": "다케노코다이라 슬로프"
+      },
+      "url": "https://skiday.app/qNZn0zI8wvmOV2CZ3OFY/869223047446750/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/naeba/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "sahoro",
+  "webcams": [
+    {
+      "label": "Live Camera 24",
+      "label_i18n": {
+        "en": "Live Camera 24",
+        "ja": "ライブカメラ24",
+        "ko": "라이브 카메라 24"
+      },
+      "url": "https://sahoro-resort.com/livecam/glive.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://sahoro-resort.com/winter/live-camera-24",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}
