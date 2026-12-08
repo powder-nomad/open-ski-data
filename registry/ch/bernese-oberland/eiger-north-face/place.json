@@ -4,6 +4,10 @@
   "region_slug": "bernese-oberland",
   "place_slug": "eiger-north-face",
   "name": "Eiger North Face",
+  "name_i18n": {
+    "ko": "아이거 북벽",
+    "en": "Eiger North Face"
+  },
   "region": "Bernese Oberland",
   "country": "Switzerland",
   "coordinates": {

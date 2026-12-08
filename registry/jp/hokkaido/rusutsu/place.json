@@ -4,6 +4,11 @@
   "region_slug": "hokkaido",
   "place_slug": "rusutsu",
   "name": "Rusutsu Resort",
+  "name_i18n": {
+    "ko": "루스츠",
+    "en": "Rusutsu Resort",
+    "ja": "ルスツリゾート"
+  },
   "region": "Hokkaido",
   "country": "Japan",
   "coordinates": {

@@ -4,6 +4,10 @@
   "region_slug": "british-columbia",
   "place_slug": "whistler-blackcomb",
   "name": "Whistler Blackcomb",
+  "name_i18n": {
+    "ko": "휘슬러 블랙콤",
+    "en": "Whistler Blackcomb"
+  },
   "region": "British Columbia",
   "country": "Canada",
   "coordinates": {

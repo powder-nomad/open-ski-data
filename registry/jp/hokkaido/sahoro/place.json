@@ -4,6 +4,11 @@
   "region_slug": "hokkaido",
   "place_slug": "sahoro",
   "name": "Sahoro Resort",
+  "name_i18n": {
+    "ko": "사호로",
+    "en": "Sahoro Resort",
+    "ja": "サホロリゾート"
+  },
   "region": "Hokkaido",
   "country": "Japan",
   "coordinates": {

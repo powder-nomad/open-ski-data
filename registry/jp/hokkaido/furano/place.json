@@ -4,6 +4,11 @@
   "region_slug": "hokkaido",
   "place_slug": "furano",
   "name": "Furano Ski Resort",
+  "name_i18n": {
+    "ko": "후라노",
+    "en": "Furano Ski Resort",
+    "ja": "富良野スキー場"
+  },
   "region": "Hokkaido",
   "country": "Japan",
   "coordinates": {

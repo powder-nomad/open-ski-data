@@ -4,6 +4,11 @@
   "region_slug": "hokkaido",
   "place_slug": "kiroro",
   "name": "Kiroro Snow World",
+  "name_i18n": {
+    "ko": "키로로",
+    "en": "Kiroro Snow World",
+    "ja": "キロロリゾート"
+  },
   "region": "Hokkaido",
   "country": "Japan",
   "coordinates": {

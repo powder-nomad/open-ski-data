@@ -4,6 +4,11 @@
   "region_slug": "hokkaido",
   "place_slug": "kamui-ski-links",
   "name": "Kamui Ski Links",
+  "name_i18n": {
+    "ko": "카무이 스키 링크스",
+    "en": "Kamui Ski Links",
+    "ja": "カムイスキーリンクス"
+  },
   "region": "Hokkaido",
   "country": "Japan",
   "coordinates": {
