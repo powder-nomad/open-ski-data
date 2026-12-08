@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "kiroro",
+  "webcams": [
+    {
+      "label": "Base Area",
+      "label_i18n": {
+        "en": "Base Area",
+        "ja": "ベースエリア",
+        "ko": "베이스 에어리어"
+      },
+      "url": "https://www.youtube.com/embed/q96NwhD6Lrw",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.kiroro.co.jp/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "24-Hour Snowfall Camera",
+      "label_i18n": {
+        "en": "24-Hour Snowfall Camera",
+        "ja": "24時間降雪カメラ",
+        "ko": "24시간 강설 카메라"
+      },
+      "url": "https://www.youtube.com/embed/Y3bXHw8TA2o",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.kiroro.co.jp/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Asari Peak (Kiroro Gondola)",
+      "label_i18n": {
+        "en": "Asari Peak (Kiroro Gondola)",
+        "ja": "「キロロゴンドラ」朝里岳山頂",
+        "ko": "키로로 곤돌라 아사리다케 정상"
+      },
+      "url": "https://www.youtube.com/embed/qtU23CdE7mU",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.kiroro.co.jp/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Nagamine No.2 Area",
+      "label_i18n": {
+        "en": "Nagamine No.2 Area",
+        "ja": "長峰第2エリア",
+        "ko": "나가미네 제2 에어리어"
+      },
+      "url": "https://www.youtube.com/embed/RVblxnP4Ry8",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.kiroro.co.jp/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Powder Ride",
+      "label_i18n": {
+        "en": "Powder Ride",
+        "ja": "パウダーライド",
+        "ko": "파우더 라이드"
+      },
+      "url": "https://skiday.app/i9wkue1eYPGIAK6Whzk2/860728064774362/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.kiroro.co.jp/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Mountain Center",
+      "label_i18n": {
+        "en": "Mountain Center",
+        "ja": "マウンテンセンター前",
+        "ko": "마운틴 센터 앞"
+      },
+      "url": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/_template/getlivecameraimage3.php",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.kiroro.co.jp/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "nagano",
+  "place_slug": "nozawa-onsen",
+  "webcams": [
+    {
+      "label": "Yamabiko D Course",
+      "label_i18n": {
+        "en": "Yamabiko D Course",
+        "ja": "やまびこDコース",
+        "ko": "야마비코 D 코스"
+      },
+      "url": "https://nozawaski.sakura.ne.jp/livecam/yamabiko.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://nozawaski.com/winter/course/livecam_map/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Paradise Slope",
+      "label_i18n": {
+        "en": "Paradise Slope",
+        "ja": "パラダイスゲレンデ",
+        "ko": "파라다이스 슬로프"
+      },
+      "url": "https://nozawaski.sakura.ne.jp/livecam/paradise.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://nozawaski.com/winter/course/livecam_map/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Hikage Slope",
+      "label_i18n": {
+        "en": "Hikage Slope",
+        "ja": "日影ゲレンデ",
+        "ko": "히카게 슬로프"
+      },
+      "url": "https://nozawaski.sakura.ne.jp/livecam/hikage.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://nozawaski.com/winter/course/livecam_map/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Nagasaka Slope",
+      "label_i18n": {
+        "en": "Nagasaka Slope",
+        "ja": "長坂ゲレンデ",
+        "ko": "나가사카 슬로프"
+      },
+      "url": "https://nozawaski.sakura.ne.jp/livecam/nagasaka.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://nozawaski.com/winter/course/livecam_map/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Parking Lot 2",
+      "label_i18n": {
+        "en": "Parking Lot 2",
+        "ja": "第二駐車場",
+        "ko": "제2 주차장"
+      },
+      "url": "https://nozawaski.sakura.ne.jp/livecam/karasawa.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://nozawaski.com/winter/course/livecam_map/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Parking Lot 1",
+      "label_i18n": {
+        "en": "Parking Lot 1",
+        "ja": "第一駐車場",
+        "ko": "제1 주차장"
+      },
+      "url": "https://skiday.app/On0LIvYs1hEqyDWu1SUF/869223040348649/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://nozawaski.com/winter/course/livecam_map/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

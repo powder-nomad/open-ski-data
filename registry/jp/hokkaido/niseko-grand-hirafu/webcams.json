@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "niseko-grand-hirafu",
+  "webcams": [
+    {
+      "label": "Mt. Annupuri from Ace Hill",
+      "label_i18n": {
+        "en": "Mt. Annupuri from Ace Hill",
+        "ja": "エースヒルからのアンヌプリ",
+        "ko": "에이스 힐에서 본 안누푸리"
+      },
+      "url": "https://www.youtube.com/embed/rohRIUyUQHU",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.niseko.ne.jp/en/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Slopes from Mountain Center",
+      "label_i18n": {
+        "en": "Slopes from Mountain Center",
+        "ja": "マウンテンセンターからのゲレンデ",
+        "ko": "마운틴 센터에서 본 슬로프"
+      },
+      "url": "https://www.youtube.com/embed/taDZzy8yMTw",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.niseko.ne.jp/en/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

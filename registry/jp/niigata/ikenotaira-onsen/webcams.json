@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "niigata",
+  "place_slug": "ikenotaira-onsen",
+  "webcams": [
+    {
+      "label": "Kayaba Slope Base",
+      "label_i18n": {
+        "en": "Kayaba Slope Base",
+        "ja": "カヤバゲレンデベース付近",
+        "ko": "카야바 슬로프 베이스 부근"
+      },
+      "url": "https://skiday.app/wpye7B2O6U90oNsX2gGO/869223040349050/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://alpenblick-resort.com/livecam",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

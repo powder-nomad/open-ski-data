@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "niigata",
+  "place_slug": "myoko-suginohara",
+  "webcams": [
+    {
+      "label": "Suginohara Gondola Summit",
+      "label_i18n": {
+        "en": "Suginohara Gondola Summit",
+        "ja": "杉ノ原ゴンドラ山頂付近",
+        "ko": "스기노하라 곤돌라 정상 부근"
+      },
+      "url": "https://skiday.app/VRS5F9pI34lRb9HUzLBN/865036047360654/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/myoko/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Mitahara No.2 High-Speed Lift Summit",
+      "label_i18n": {
+        "en": "Mitahara No.2 High-Speed Lift Summit",
+        "ja": "三田原第2高速リフト山頂付近",
+        "ko": "미타하라 제2 고속 리프트 정상 부근"
+      },
+      "url": "https://skiday.app/VRS5F9pI34lRb9HUzLBN/869223046915110/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/myoko/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "niseko-annupuri",
+  "webcams": [
+    {
+      "label": "Niseko Annupuri International Ski Area",
+      "label_i18n": {
+        "en": "Niseko Annupuri International Ski Area",
+        "ja": "ニセコアンヌプリ国際スキー場",
+        "ko": "니세코 안누푸리 국제 스키장"
+      },
+      "url": "https://www.youtube.com/embed/z4xJYd7931A",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.niseko.ne.jp/en/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

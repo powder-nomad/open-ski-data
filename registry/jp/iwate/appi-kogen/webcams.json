@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "iwate",
+  "place_slug": "appi-kogen",
+  "webcams": [
+    {
+      "label": "Base",
+      "label_i18n": {
+        "en": "Base",
+        "ja": "山麓",
+        "ko": "산기슭"
+      },
+      "url": "https://www.youtube.com/embed/WKSaS88KhWo",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.appi.co.jp/live-camera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Summit",
+      "label_i18n": {
+        "en": "Summit",
+        "ja": "山頂",
+        "ko": "정상"
+      },
+      "url": "https://www.youtube.com/embed/G5w7mPr5ATg",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.appi.co.jp/live-camera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

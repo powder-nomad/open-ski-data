@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "niigata",
+  "place_slug": "kagura",
+  "webcams": [
+    {
+      "label": "Tashiro Area",
+      "label_i18n": {
+        "en": "Tashiro Area",
+        "ja": "田代エリア",
+        "ko": "다시로 에어리어"
+      },
+      "url": "https://skiday.app/i5tCGq5NoeXiz8wHgPQe/865036047347198/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/kagura/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Mitsumata Area",
+      "label_i18n": {
+        "en": "Mitsumata Area",
+        "ja": "みつまたエリア",
+        "ko": "미쓰마타 에어리어"
+      },
+      "url": "https://skiday.app/i5tCGq5NoeXiz8wHgPQe/865036047347867/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/kagura/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Kagura Area",
+      "label_i18n": {
+        "en": "Kagura Area",
+        "ja": "かぐらエリア",
+        "ko": "가구라 에어리어"
+      },
+      "url": "https://skiday.app/i5tCGq5NoeXiz8wHgPQe/869223046913016/embed",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.princehotels.co.jp/ski/kagura/livecamera/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

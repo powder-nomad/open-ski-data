@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "hokkaido",
+  "place_slug": "rusutsu",
+  "webcams": [
+    {
+      "label": "West Mountain",
+      "label_i18n": {
+        "en": "West Mountain",
+        "ja": "ウエストMt.",
+        "ko": "웨스트 마운틴"
+      },
+      "url": "https://rusutsu.com/live-mountain-cams/",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://rusutsu.com/live-mountain-cams/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "West Mountain (Lake Toya View)",
+      "label_i18n": {
+        "en": "West Mountain (Lake Toya View)",
+        "ja": "ウエストMt.（洞爺湖View）",
+        "ko": "웨스트 마운틴 (도야호 뷰)"
+      },
+      "url": "https://rusutsu.com/live-mountain-cams/",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://rusutsu.com/live-mountain-cams/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "West Mountain (Mt. Yotei View)",
+      "label_i18n": {
+        "en": "West Mountain (Mt. Yotei View)",
+        "ja": "ウエストMt.（羊蹄山View）",
+        "ko": "웨스트 마운틴 (요테이산 뷰)"
+      },
+      "url": "https://rusutsu.com/live-mountain-cams/",
+      "type": "external",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://rusutsu.com/live-mountain-cams/",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Mt. Isola 24-Hour Snowfall Camera",
+      "label_i18n": {
+        "en": "Mt. Isola 24-Hour Snowfall Camera",
+        "ja": "Mt.イゾラ（24時間降雪カメラ）",
+        "ko": "이졸라 마운틴 (24시간 강설 카메라)"
+      },
+      "url": "https://kamori.co.jp/rusutsu-sys/camera/steamB.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://rusutsu.com/live-mountain-cams/",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

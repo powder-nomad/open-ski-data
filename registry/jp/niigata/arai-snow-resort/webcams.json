@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "niigata",
+  "place_slug": "arai-snow-resort",
+  "webcams": [
+    {
+      "label": "Mt. Okenashi Summit",
+      "label_i18n": {
+        "en": "Mt. Okenashi Summit",
+        "ja": "大毛無山山頂",
+        "ko": "오케나시산 정상"
+      },
+      "url": "https://www.youtube.com/embed/ZVyRpGjjjqc",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.lottehotel.com/arai-resort/en/snow/slopes-guide",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Top of B-Free and Encore",
+      "label_i18n": {
+        "en": "Top of B-Free and Encore",
+        "ja": "ビーフリー＆アンコール上部",
+        "ko": "비프리 & 앙코르 상부"
+      },
+      "url": "https://www.youtube.com/embed/6ivJGHPaIm4",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.lottehotel.com/arai-resort/en/snow/slopes-guide",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Around Zendana Station",
+      "label_i18n": {
+        "en": "Around Zendana Station",
+        "ja": "膳棚ステーション周辺",
+        "ko": "젠다나 스테이션 주변"
+      },
+      "url": "https://www.youtube.com/embed/MmdN7hRxa08",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.lottehotel.com/arai-resort/en/snow/slopes-guide",
+        "last_verified": "2026-12-08"
+      }
+    },
+    {
+      "label": "Around Roppongi Station",
+      "label_i18n": {
+        "en": "Around Roppongi Station",
+        "ja": "六本木ステーション周辺",
+        "ko": "롯폰기 스테이션 주변"
+      },
+      "url": "https://www.youtube.com/embed/kQskivhwAwE",
+      "type": "iframe",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.lottehotel.com/arai-resort/en/snow/slopes-guide",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}

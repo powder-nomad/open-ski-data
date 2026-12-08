@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../schemas/webcam.schema.json",
+  "country_code": "jp",
+  "region_slug": "nagano",
+  "place_slug": "madarao-kogen",
+  "webcams": [
+    {
+      "label": "View from the Information Center",
+      "label_i18n": {
+        "en": "View from the Information Center",
+        "ja": "インフォメーションセンターから",
+        "ko": "인포메이션 센터에서 본 전경"
+      },
+      "url": "https://madarao.jp/livecam/upload/Live-18.jpg",
+      "type": "image",
+      "provenance": {
+        "source": "operator",
+        "source_url": "https://www.madarao.jp/ski/live-camera",
+        "last_verified": "2026-12-08"
+      }
+    }
+  ]
+}
