@@ -19,12 +19,6 @@
       "name": "Canada",
       "default_language": "en",
       "path": "registry/ca/index.json"
-    },
-    {
-      "country_code": "ch",
-      "name": "Switzerland",
-      "default_language": "de",
-      "path": "registry/ch/index.json"
     }
   ],
   "ski_domains_path": "registry/ski-domains/index.json"
