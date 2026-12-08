@@ -9,6 +9,16 @@
     "en": "Sapporo Teine",
     "ja": "サッポロテイネ"
   },
+  "region_i18n": {
+    "ko": "홋카이도",
+    "en": "Hokkaido",
+    "ja": "北海道"
+  },
+  "country_i18n": {
+    "ko": "일본",
+    "en": "Japan",
+    "ja": "日本"
+  },
   "region": "Hokkaido",
   "country": "Japan",
   "coordinates": {
