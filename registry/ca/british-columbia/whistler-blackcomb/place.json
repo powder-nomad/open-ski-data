@@ -8,6 +8,16 @@
     "ko": "휘슬러 블랙콤",
     "en": "Whistler Blackcomb"
   },
+  "region_i18n": {
+    "ko": "브리티시컬럼비아",
+    "en": "British Columbia",
+    "ja": "ブリティッシュコロンビア"
+  },
+  "country_i18n": {
+    "ko": "캐나다",
+    "en": "Canada",
+    "ja": "カナダ"
+  },
   "region": "British Columbia",
   "country": "Canada",
   "coordinates": {
