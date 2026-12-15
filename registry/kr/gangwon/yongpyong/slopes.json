@@ -1149,8 +1149,12 @@
     },
     {
       "id": "unnamed-533199663",
-      "name": "unnamed-533199663",
-      "name_i18n": {},
+      "name": "Red",
+      "name_i18n": {
+        "ko": "레드",
+        "en": "Red",
+        "ja": "レッド"
+      },
       "type": "run",
       "difficulty": "intermediate",
       "length_m": 85.3,
@@ -1400,8 +1404,12 @@
     },
     {
       "id": "unnamed-533210088",
-      "name": "unnamed-533210088",
-      "name_i18n": {},
+      "name": "New Red",
+      "name_i18n": {
+        "ko": "뉴레드",
+        "en": "New Red",
+        "ja": "ニューレッド"
+      },
       "type": "run",
       "difficulty": "advanced",
       "length_m": 41.4,
@@ -2636,9 +2644,13 @@
     },
     {
       "id": "unnamed-53340624703",
-      "name": "unnamed-53340624703",
-      "name_i18n": {},
-      "type": "run",
+      "name": "Yellow → Mega Green",
+      "name_i18n": {
+        "ko": "옐로우 → 메가그린",
+        "en": "Yellow → Mega Green",
+        "ja": "イエロー → メガグリーン"
+      },
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 90.3,
       "coordinates": [
@@ -2731,8 +2743,12 @@
     },
     {
       "id": "unnamed-996685260",
-      "name": "unnamed-996685260",
-      "name_i18n": {},
+      "name": "Pink",
+      "name_i18n": {
+        "ko": "핑크",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
       "type": "run",
       "difficulty": "beginner",
       "length_m": 104.3,
