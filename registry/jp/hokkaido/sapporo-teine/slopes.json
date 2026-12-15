@@ -1073,7 +1073,7 @@
       "id": "unnamed-506729410",
       "name": "unnamed-506729410",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 32.9,
       "connected_slope_ids": [

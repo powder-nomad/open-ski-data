@@ -2886,7 +2886,7 @@
       "id": "unnamed-678854929",
       "name": "unnamed-678854929",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "intermediate",
       "length_m": 119.2,
       "connected_slope_ids": [
@@ -2927,7 +2927,7 @@
       "id": "unnamed-678854937",
       "name": "unnamed-678854937",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "intermediate",
       "length_m": 47.6,
       "connected_slope_ids": [
@@ -2960,7 +2960,7 @@
       "id": "unnamed-678854940",
       "name": "unnamed-678854940",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "intermediate",
       "length_m": 40.0,
       "connected_slope_ids": [
@@ -4279,7 +4279,7 @@
       "id": "unnamed-1517883158",
       "name": "unnamed-1517883158",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 47.8,
       "connected_slope_ids": [

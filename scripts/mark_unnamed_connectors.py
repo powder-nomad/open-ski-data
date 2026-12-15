@@ -1,0 +1,146 @@
+#!/usr/bin/env python3
+"""Mark short unnamed OSM pieces that link named runs as access routes.
+
+The OSM import names a piste with no `name` tag `unnamed-<id>`. Most of these
+are short pieces: a link between two named runs, or a stub onto one. Listed
+as runs, they show up in apps as rows called `unnamed-…`.
+
+This script retypes such a piece from `run` to `access_route`, the type the
+importer already gives OSM `piste:type=connection` ways. It changes no id,
+name or geometry, so stable ids and every slope-graph reference stay as they
+are, and it is safe to re-run after an import.
+
+A piece is retyped when all of these hold:
+  - its name is still `unnamed-…` and its type is `run`
+  - it is shorter than --max-length (default 150 m)
+  - it touches at least one named slope (`connected_slope_ids`)
+  - it does not look like the continuation of a single named run: no end of
+    it meets an end of a named neighbour of the same difficulty heading the
+    same way (within 35°). Those are probably part of that run, and are left
+    for naming by hand; the report lists them.
+
+Usage:
+  python scripts/mark_unnamed_connectors.py            # write changes + report
+  python scripts/mark_unnamed_connectors.py --dry-run  # report only
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REGISTRY = ROOT / "registry"
+REPORT = ROOT / "scripts" / "review" / "unnamed-connectors.md"
+
+TOUCH_M = 15.0
+ALIGN_DEG = 35.0
+
+
+def is_unnamed(s: dict) -> bool:
+    return str(s.get("name", "")).startswith("unnamed-")
+
+
+def dist_m(a: dict, b: dict) -> float:
+    lat1, lon1, lat2, lon2 = map(math.radians, (a["lat"], a["lon"], b["lat"], b["lon"]))
+    h = math.sin((lat2 - lat1) / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2
+    return 2 * 6_371_000 * math.asin(math.sqrt(h))
+
+
+def bearing(a: dict, b: dict) -> float:
+    lat1, lat2 = math.radians(a["lat"]), math.radians(b["lat"])
+    dlon = math.radians(b["lon"] - a["lon"])
+    x = math.sin(dlon) * math.cos(lat2)
+    y = math.cos(lat1) * math.sin(lat2) - math.sin(lat1) * math.cos(lat2) * math.cos(dlon)
+    return math.degrees(math.atan2(x, y)) % 360
+
+
+def angle_between(a: float, b: float) -> float:
+    d = abs(a - b) % 360
+    return min(d, 360 - d)
+
+
+def heading_at(coords: list[dict], at_start: bool) -> float | None:
+    """Direction of travel leaving the start, or arriving at the end."""
+    if len(coords) < 2:
+        return None
+    return bearing(coords[0], coords[1]) if at_start else bearing(coords[-2], coords[-1])
+
+
+def continues(piece: dict, run: dict) -> bool:
+    """Whether `piece` reads as more of `run`: end to start (or start to end), heading the same way."""
+    p, r = piece.get("coordinates") or [], run.get("coordinates") or []
+    if len(p) < 2 or len(r) < 2 or piece.get("difficulty") != run.get("difficulty"):
+        return False
+    # run end → piece start, or piece end → run start: same direction of travel at the join.
+    for a, b in ((r, p), (p, r)):
+        if dist_m(a[-1], b[0]) <= TOUCH_M:
+            ha, hb = heading_at(a, at_start=False), heading_at(b, at_start=True)
+            if ha is not None and hb is not None and angle_between(ha, hb) <= ALIGN_DEG:
+                return True
+    return False
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--max-length", type=float, default=150.0)
+    args = ap.parse_args()
+
+    marked: list[tuple[str, str, float, list[str]]] = []
+    kept: list[tuple[str, str, float, str]] = []
+    for path in sorted(REGISTRY.glob("*/*/*/slopes.json")):
+        data = json.loads(path.read_text())
+        slopes = data.get("slopes", [])
+        by_id = {s["id"]: s for s in slopes}
+        place = data.get("place_slug") or path.parent.name
+        changed = False
+        for s in slopes:
+            if not is_unnamed(s) or s.get("type") != "run":
+                continue
+            length = s.get("length_m") or 0
+            if length >= args.max_length:
+                continue
+            named = [by_id[i] for i in s.get("connected_slope_ids", []) if i in by_id and not is_unnamed(by_id[i])]
+            if not named:
+                continue
+            cont = [n for n in named if continues(s, n)]
+            if len({n["id"] for n in cont}) == 1:
+                kept.append((place, s["id"], length, cont[0]["name"]))
+                continue
+            s["type"] = "access_route"
+            changed = True
+            marked.append((place, s["id"], length, sorted({n["name"] for n in named})))
+        if changed and not args.dry_run:
+            path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+    lines = [
+        "# Unnamed pieces retyped as access routes",
+        "",
+        f"Generated by `scripts/mark_unnamed_connectors.py` (max length {args.max_length:.0f} m).",
+        "",
+        f"## Retyped: {len(marked)}",
+        "",
+        "| Place | Id | Length (m) | Named neighbours |",
+        "|---|---|---|---|",
+        *[f"| {p} | `{i}` | {l:.0f} | {', '.join(n)} |" for p, i, l, n in marked],
+        "",
+        f"## Left as runs: probably part of a named run ({len(kept)})",
+        "",
+        "These continue one named run in the same direction and difficulty. Name them",
+        "after that run by hand (or merge them) once checked against the trail map.",
+        "",
+        "| Place | Id | Length (m) | Continues |",
+        "|---|---|---|---|",
+        *[f"| {p} | `{i}` | {l:.0f} | {n} |" for p, i, l, n in kept],
+        "",
+    ]
+    if not args.dry_run:
+        REPORT.parent.mkdir(parents=True, exist_ok=True)
+        REPORT.write_text("\n".join(lines))
+    print(f"retyped {len(marked)}, left {len(kept)} that continue a named run")
+
+
+if __name__ == "__main__":
+    main()

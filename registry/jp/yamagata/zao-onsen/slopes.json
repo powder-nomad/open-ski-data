@@ -3211,7 +3211,7 @@
       "id": "unnamed-488304955",
       "name": "unnamed-488304955",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "intermediate",
       "length_m": 146.5,
       "connected_slope_ids": [
@@ -3371,7 +3371,7 @@
       "id": "unnamed-48830496300",
       "name": "unnamed-48830496300",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "intermediate",
       "length_m": 49.3,
       "connected_slope_ids": [
@@ -3596,7 +3596,7 @@
       "id": "unnamed-48830496404",
       "name": "unnamed-48830496404",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "advanced",
       "length_m": 24.9,
       "connected_slope_ids": [
@@ -3994,7 +3994,7 @@
       "id": "unnamed-48830497500",
       "name": "unnamed-48830497500",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 122.6,
       "connected_slope_ids": [
@@ -5565,7 +5565,7 @@
       "id": "unnamed-48830500215",
       "name": "unnamed-48830500215",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 148.6,
       "connected_slope_ids": [
@@ -5818,7 +5818,7 @@
       "id": "unnamed-48830500235",
       "name": "unnamed-48830500235",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 62.2,
       "connected_slope_ids": [
@@ -6431,7 +6431,7 @@
       "id": "unnamed-88827002800",
       "name": "unnamed-88827002800",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "intermediate",
       "length_m": 120.8,
       "connected_slope_ids": [
@@ -6659,7 +6659,7 @@
       "id": "unnamed-88827003000",
       "name": "unnamed-88827003000",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 67.4,
       "connected_slope_ids": [
@@ -6696,7 +6696,7 @@
       "id": "unnamed-88827003002",
       "name": "unnamed-88827003002",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 27.7,
       "connected_slope_ids": [
@@ -6878,7 +6878,7 @@
       "id": "unnamed-88827003101",
       "name": "unnamed-88827003101",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "intermediate",
       "length_m": 73.3,
       "connected_slope_ids": [
@@ -7134,7 +7134,7 @@
       "id": "unnamed-88827003300",
       "name": "unnamed-88827003300",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 53.1,
       "connected_slope_ids": [
@@ -7163,7 +7163,7 @@
       "id": "unnamed-88827003301",
       "name": "unnamed-88827003301",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 52.0,
       "connected_slope_ids": [
@@ -7191,7 +7191,7 @@
       "id": "unnamed-88827003302",
       "name": "unnamed-88827003302",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 29.7,
       "connected_slope_ids": [
@@ -7215,7 +7215,7 @@
       "id": "unnamed-88827003303",
       "name": "unnamed-88827003303",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 47.3,
       "connected_slope_ids": [
@@ -7968,7 +7968,7 @@
       "id": "unnamed-88827003900",
       "name": "unnamed-88827003900",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 40.5,
       "connected_slope_ids": [
@@ -7997,7 +7997,7 @@
       "id": "unnamed-88827003901",
       "name": "unnamed-88827003901",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 67.4,
       "connected_slope_ids": [
@@ -8035,7 +8035,7 @@
       "id": "unnamed-88827004000",
       "name": "unnamed-88827004000",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 30.7,
       "connected_slope_ids": [
@@ -8065,7 +8065,7 @@
       "id": "unnamed-88827004001",
       "name": "unnamed-88827004001",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 63.6,
       "connected_slope_ids": [
@@ -8099,7 +8099,7 @@
       "id": "unnamed-88827004100",
       "name": "unnamed-88827004100",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 96.9,
       "connected_slope_ids": [
@@ -9718,7 +9718,7 @@
       "id": "unnamed-888270056",
       "name": "unnamed-888270056",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 77.7,
       "connected_slope_ids": [
@@ -10607,7 +10607,7 @@
       "id": "unnamed-88827006700",
       "name": "unnamed-88827006700",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 134.5,
       "connected_slope_ids": [
@@ -10703,7 +10703,7 @@
       "id": "unnamed-888270068",
       "name": "unnamed-888270068",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "beginner",
       "length_m": 141.3,
       "connected_slope_ids": [
@@ -10748,7 +10748,7 @@
       "id": "unnamed-888270069",
       "name": "unnamed-888270069",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": "advanced",
       "length_m": 142.2,
       "connected_slope_ids": [

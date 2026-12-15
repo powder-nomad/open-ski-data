@@ -124,3 +124,16 @@ yellow-dashed. Click an edge (or pick from the sidebar) for details.
 The Maps API key needs the **Map Tiles API** enabled and is cached
 in localStorage on your browser only. Set `?data_base=` to point at
 a non-GitHub mirror if needed.
+
+## Unnamed connector pieces
+
+OSM pistes with no name come in as `unnamed-<id>`. After an import, run
+
+```bash
+python scripts/mark_unnamed_connectors.py
+```
+
+to retype the short ones (under 150 m) that link named runs as `access_route`, so apps
+don't list them as runs. Ids, names and geometry are untouched. Pieces that look like
+the continuation of one named run are left as runs and listed in
+`scripts/review/unnamed-connectors.md` for naming by hand.

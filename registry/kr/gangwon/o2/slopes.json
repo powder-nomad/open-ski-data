@@ -777,7 +777,7 @@
       "id": "unnamed-79121776935",
       "name": "unnamed-79121776935",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": null,
       "length_m": 59.9,
       "coordinates": [
@@ -3077,7 +3077,7 @@
       "id": "unnamed-82336286522",
       "name": "unnamed-82336286522",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": null,
       "length_m": 149.8,
       "coordinates": [
@@ -3471,7 +3471,7 @@
       "id": "unnamed-82336286808",
       "name": "unnamed-82336286808",
       "name_i18n": {},
-      "type": "run",
+      "type": "access_route",
       "difficulty": null,
       "length_m": 49.4,
       "coordinates": [
