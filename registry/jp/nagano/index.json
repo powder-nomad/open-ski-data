@@ -39,6 +39,12 @@
       "name": "Shiga Kogen",
       "path": "registry/jp/nagano/shiga-kogen/place.json",
       "kind": "resort"
+    },
+    {
+      "place_slug": "hakuba-happo-one",
+      "name": "Hakuba Happo-one",
+      "path": "registry/jp/nagano/hakuba-happo-one/place.json",
+      "kind": "resort"
     }
   ]
 }
